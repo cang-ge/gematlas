@@ -35,5 +35,19 @@ history_zh: |
 history_en: |
   Diamond's 'eternal' symbolism stems from its hardness. Golconda yielded the great legends (Hope, Regent); Kimberley (1866) transformed supply.
 images:
-  main: diamond.png
-  gallery: [diamond-gallery-1.png, diamond-gallery-2.png]
+  main:
+    src: "diamond.png"
+    alt:
+      zh: "三枚镶嵌透明刻面宝石的戒指并列展示。"
+      en: "Three rings set with clear faceted stones are displayed together."
+  gallery:
+    -
+      src: "diamond-gallery-1.png"
+      alt:
+        zh: "一枚单颗圆形宝石戒指置于暖色背景前。"
+        en: "A solitaire ring with a round stone is shown against a warm background."
+    -
+      src: "diamond-gallery-2.png"
+      alt:
+        zh: "圆形主石周围环绕一圈小颗粒的戒指特写。"
+        en: "Close-up of a ring with small stones surrounding its round center."

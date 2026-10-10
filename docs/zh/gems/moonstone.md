@@ -21,7 +21,7 @@ gem: moonstone
     </dl>
     <a class="gem-detail__language" href="../../gems/moonstone.html" hreflang="en">English: Moonstone <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/moonstone/moonstone.png" alt="月光石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/moonstone/moonstone.png" alt="一块浅色柱状晶体立在深色背景中。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="moonstone" current-gem-label="月光石" />
@@ -75,9 +75,9 @@ gem: moonstone
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/moonstone/moonstone-gallery-1.jpg" alt="月光石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/moonstone/moonstone-gallery-2.jpg" alt="月光石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/moonstone/moonstone-gallery-3.jpg" alt="月光石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/moonstone/moonstone-gallery-1.jpg" alt="手指托着一块乳白半透明的原石。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/moonstone/moonstone-gallery-2.jpg" alt="一颗乳白色椭圆形抛光 cabochon 置于浅灰背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/moonstone/moonstone-gallery-3.jpg" alt="一块灰白色粗晶体的表面映出蓝色光泽。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

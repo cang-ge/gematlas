@@ -21,7 +21,7 @@ gem: opal
     </dl>
     <a class="gem-detail__language" href="../../gems/opal.html" hreflang="en">English: Opal <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/opal/opal.jpg" alt="欧泊" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/opal/opal.jpg" alt="一颗椭圆形抛光宝石在深色背景上呈现多彩闪光。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="opal" current-gem-label="欧泊" />
@@ -75,9 +75,9 @@ gem: opal
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/opal/opal-gallery-1.jpg" alt="欧泊" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/opal/opal-gallery-2.jpg" alt="欧泊" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/opal/opal-gallery-3.jpg" alt="欧泊" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/opal/opal-gallery-1.jpg" alt="一枚水滴形多彩宝石吊坠悬挂在细链上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/opal/opal-gallery-2.jpg" alt="一枚椭圆形多彩主石镶于钻石风格的戒托中。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/opal/opal-gallery-3.jpg" alt="一颗椭圆形抛光 cabochon 呈现蓝绿与橙黄色闪光。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

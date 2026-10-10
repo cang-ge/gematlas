@@ -21,7 +21,7 @@ gem: prehnite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/prehnite.html" hreflang="zh-CN">中文: 葡萄石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/prehnite/prehnite.jpg" alt="Prehnite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/prehnite/prehnite.jpg" alt="Pale-green translucent crystals cover a dark matrix." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="prehnite" current-gem-label="Prehnite" />
@@ -75,9 +75,9 @@ gem: prehnite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/prehnite/prehnite-gallery-1.png" alt="Prehnite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/prehnite/prehnite-gallery-2.jpg" alt="Prehnite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/prehnite/prehnite-gallery-3.jpg" alt="Prehnite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/prehnite/prehnite-gallery-1.png" alt="A pale sculptural crystal specimen is shown in an indoor display." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/prehnite/prehnite-gallery-2.jpg" alt="A pale-green round slice contains a small dark mineral near its center." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/prehnite/prehnite-gallery-3.jpg" alt="A cluster of pale-green rounded crystals rests on a dark base." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

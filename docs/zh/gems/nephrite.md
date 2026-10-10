@@ -21,7 +21,7 @@ gem: nephrite
     </dl>
     <a class="gem-detail__language" href="../../gems/nephrite.html" hreflang="en">English: Nephrite (Hetian Jade) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/nephrite/nephrite.jpg" alt="软玉" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/nephrite/nephrite.jpg" alt="一枚浅灰绿色长方形吊坠垂挂在彩色编绳上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="nephrite" current-gem-label="软玉" />
@@ -75,9 +75,9 @@ gem: nephrite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/nephrite/nephrite-gallery-1.jpg" alt="软玉" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/nephrite/nephrite-gallery-2.jpg" alt="软玉" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/nephrite/nephrite-gallery-3.jpg" alt="软玉" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/nephrite/nephrite-gallery-1.jpg" alt="一件圆环形深色玉石雕件置于黑色背景上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/nephrite/nephrite-gallery-2.jpg" alt="绿色石材的近景呈现细密交织的纹理。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/nephrite/nephrite-gallery-3.jpg" alt="一枚浅黄色长方形吊坠雕有花叶纹饰。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

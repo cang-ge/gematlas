@@ -21,7 +21,7 @@ gem: sugilite
     </dl>
     <a class="gem-detail__language" href="../../gems/sugilite.html" hreflang="en">English: Sugilite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/sugilite/sugilite.jpg" alt="苏纪石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/sugilite/sugilite.jpg" alt="一串紫色圆珠手链盘放在棕色织物上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="sugilite" current-gem-label="苏纪石" />
@@ -75,9 +75,9 @@ gem: sugilite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/sugilite/sugilite-gallery-1.png" alt="苏纪石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/sugilite/sugilite-gallery-2.png" alt="苏纪石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/sugilite/sugilite-gallery-3.png" alt="苏纪石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/sugilite/sugilite-gallery-1.png" alt="一颗粉紫色椭圆形宝石镶于银色戒指中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/sugilite/sugilite-gallery-2.png" alt="手部佩戴一枚紫色圆形主石戒指。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/sugilite/sugilite-gallery-3.png" alt="一颗紫色水滴形宝石镶于细长戒指托上。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

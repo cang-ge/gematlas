@@ -34,5 +34,19 @@ history_zh: |
 history_en: |
   Spessartine (mandarin garnet) glows orange; its vivid tone has surged in demand.
 images:
-  main: garnet-spessartine.jpg
-  gallery: [garnet-spessartine-gallery-1.jpg, garnet-spessartine-gallery-2.jpg]
+  main:
+    src: "garnet-spessartine.jpg"
+    alt:
+      zh: "多颗橙色晶体覆盖在浅灰色母岩表面。"
+      en: "Orange crystals cover the surface of a pale gray matrix."
+  gallery:
+    -
+      src: "garnet-spessartine-gallery-1.jpg"
+      alt:
+        zh: "一颗小型棕色宝石与“1 ct”标记并列作尺寸参照。"
+        en: "A small brown gem is shown beside a “1 ct” size reference."
+    -
+      src: "garnet-spessartine-gallery-2.jpg"
+      alt:
+        zh: "数枚棕橙色柱状晶体从岩石基质中突出。"
+        en: "Several brown-orange prismatic crystals project from a rocky matrix."

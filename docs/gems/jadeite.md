@@ -21,7 +21,7 @@ gem: jadeite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/jadeite.html" hreflang="zh-CN">中文: 翡翠 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/jadeite/jadeite.png" alt="Jadeite (Burmese Jade)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/jadeite/jadeite.png" alt="A round green carved ornament features a raised figure." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="jadeite" current-gem-label="Jadeite (Burmese Jade)" />
@@ -75,8 +75,8 @@ gem: jadeite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/jadeite/jadeite-gallery-1.png" alt="Jadeite (Burmese Jade)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/jadeite/jadeite-gallery-2.png" alt="Jadeite (Burmese Jade)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/jadeite/jadeite-gallery-1.png" alt="Several green oval jewelry pieces and matching earrings rest on wood." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/jadeite/jadeite-gallery-2.png" alt="A translucent green circular bangle is shown against a black background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

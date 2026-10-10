@@ -21,7 +21,7 @@ gem: tsavorite-garnet
     </dl>
     <a class="gem-detail__language" href="../../gems/tsavorite-garnet.html" hreflang="en">English: Tsavorite Garnet <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet.png" alt="沙弗莱石榴石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet.png" alt="一颗鲜绿色椭圆形刻面宝石置于浅色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="tsavorite-garnet" current-gem-label="沙弗莱石榴石" />
@@ -75,9 +75,9 @@ gem: tsavorite-garnet
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-1.png" alt="沙弗莱石榴石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-2.png" alt="沙弗莱石榴石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-3.png" alt="沙弗莱石榴石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-1.png" alt="一枚绿色椭圆主石镶于钻石风格戒指中并置于首饰盒内。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-2.png" alt="手指佩戴一枚绿色椭圆主石戒指。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-3.png" alt="一对绿色花朵造型耳饰由手托举展示。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

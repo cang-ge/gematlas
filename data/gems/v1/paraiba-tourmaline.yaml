@@ -34,5 +34,19 @@ history_zh: |
 history_en: |
   Discovered in Paraíba (Brazil) in 1989; copper gives its electric neon blue. Instantly iconic and among the priciest tourmalines.
 images:
-  main: paraiba-tourmaline.png
-  gallery: [paraiba-tourmaline-gallery-1.png, paraiba-tourmaline-gallery-2.png]
+  main:
+    src: "paraiba-tourmaline.png"
+    alt:
+      zh: "一颗大型蓝绿色椭圆形刻面宝石置于浅色背景上。"
+      en: "A large blue-green oval faceted gem rests on a pale background."
+  gallery:
+    -
+      src: "paraiba-tourmaline-gallery-1.png"
+      alt:
+        zh: "一枚蓝绿色主石镶于多层花形钻石风格戒托中。"
+        en: "A blue-green center stone sits in a layered floral diamond-style setting."
+    -
+      src: "paraiba-tourmaline-gallery-2.png"
+      alt:
+        zh: "一枚蓝绿色水滴形主石镶于金色戒指上。"
+        en: "A blue-green pear-shaped center stone is set in a gold-colored ring."

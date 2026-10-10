@@ -21,7 +21,7 @@ gem: tigers-eye
     </dl>
     <a class="gem-detail__language" href="../zh/gems/tigers-eye.html" hreflang="zh-CN">中文: 虎眼石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/tigers-eye/tigers-eye.jpg" alt="Tiger&#39;s Eye" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/tigers-eye/tigers-eye.jpg" alt="Three polished brown-gold cabochons are arranged side by side." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="tigers-eye" current-gem-label="Tiger&#39;s Eye" />
@@ -75,9 +75,9 @@ gem: tigers-eye
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-1.jpg" alt="Tiger&#39;s Eye" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-2.jpg" alt="Tiger&#39;s Eye" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-3.jpg" alt="Tiger&#39;s Eye" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-1.jpg" alt="Three polished brown-gold stones are displayed on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-2.jpg" alt="A polished stone with a bright golden-brown band rests in pale matrix." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/tigers-eye/tigers-eye-gallery-3.jpg" alt="A golden-brown rough stone shows parallel fibrous bands." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -32,5 +32,24 @@ history_zh: |
 history_en: |
   Discovered in the Urals in 1830 and named for Tsar Alexander II. Its green-to-red colour change makes it among the rarest gems.
 images:
-  main: alexandrite.jpg
-  gallery: [alexandrite-gallery-1.jpg, alexandrite-gallery-2.jpg, alexandrite-gallery-3.jpg]
+  main:
+    src: "alexandrite.jpg"
+    alt:
+      zh: "紫色晶体在紫外光下发出鲜艳荧光。"
+      en: "Purple crystals fluoresce brightly under ultraviolet light."
+  gallery:
+    -
+      src: "alexandrite-gallery-1.jpg"
+      alt:
+        zh: "两颗枕形刻面宝石并列，分别呈青绿色和紫红色。"
+        en: "Two cushion-cut gems sit side by side, one green and one purplish red."
+    -
+      src: "alexandrite-gallery-2.jpg"
+      alt:
+        zh: "两块颜色深浅不同的粗晶体置于浅灰背景上。"
+        en: "Two rough crystals of different tones rest on a light gray background."
+    -
+      src: "alexandrite-gallery-3.jpg"
+      alt:
+        zh: "一块半透明黄褐色粗晶体的近景。"
+        en: "Close view of a translucent brownish-yellow rough crystal."

@@ -21,7 +21,7 @@ gem: opal
     </dl>
     <a class="gem-detail__language" href="../zh/gems/opal.html" hreflang="zh-CN">中文: 欧泊 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/opal/opal.jpg" alt="Opal" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/opal/opal.jpg" alt="An oval polished stone displays multicolored flashes against a dark background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="opal" current-gem-label="Opal" />
@@ -75,9 +75,9 @@ gem: opal
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/opal/opal-gallery-1.jpg" alt="Opal" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/opal/opal-gallery-2.jpg" alt="Opal" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/opal/opal-gallery-3.jpg" alt="Opal" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/opal/opal-gallery-1.jpg" alt="A teardrop pendant with multicolored flashes hangs from a fine chain." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/opal/opal-gallery-2.jpg" alt="An oval multicolored center stone is set in a diamond-style ring." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/opal/opal-gallery-3.jpg" alt="An oval polished cabochon shows blue-green and orange-yellow flashes." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

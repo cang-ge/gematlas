@@ -21,7 +21,7 @@ gem: paraiba-tourmaline
     </dl>
     <a class="gem-detail__language" href="../../gems/paraiba-tourmaline.html" hreflang="en">English: Paraíba Tourmaline <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline.png" alt="帕拉伊巴碧玺" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline.png" alt="一颗大型蓝绿色椭圆形刻面宝石置于浅色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="paraiba-tourmaline" current-gem-label="帕拉伊巴碧玺" />
@@ -75,8 +75,8 @@ gem: paraiba-tourmaline
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline-gallery-1.png" alt="帕拉伊巴碧玺" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline-gallery-2.png" alt="帕拉伊巴碧玺" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline-gallery-1.png" alt="一枚蓝绿色主石镶于多层花形钻石风格戒托中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/paraiba-tourmaline/paraiba-tourmaline-gallery-2.png" alt="一枚蓝绿色水滴形主石镶于金色戒指上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

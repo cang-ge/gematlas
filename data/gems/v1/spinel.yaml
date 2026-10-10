@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Red spinel was long confused with ruby — Britain's 'Black Prince's Ruby' and 'Timur Ruby' are both spinels. Myanmar's Man Sin yields fine stones.
 images:
-  main: spinel.jpg
-  gallery: [spinel-gallery-1.jpg, spinel-gallery-2.jpg, spinel-gallery-3.jpg]
+  main:
+    src: "spinel.jpg"
+    alt:
+      zh: "一枚深红色八面体晶体立在浅色基质上。"
+      en: "A deep-red octahedral crystal stands on a pale matrix."
+  gallery:
+    -
+      src: "spinel-gallery-1.jpg"
+      alt:
+        zh: "一枚装饰华丽的十字形胸针镶有多颗彩色小石。"
+        en: "An ornate cross-shaped brooch is set with many colored stones."
+    -
+      src: "spinel-gallery-2.jpg"
+      alt:
+        zh: "一颗粉紫色圆形刻面宝石呈现明显的台面反光。"
+        en: "A pink-violet round faceted gem shows strong reflections across its table."
+    -
+      src: "spinel-gallery-3.jpg"
+      alt:
+        zh: "一枚紫色长方形主石镶在金色戒指中央。"
+        en: "A rectangular purple center stone sits in a gold-colored ring."

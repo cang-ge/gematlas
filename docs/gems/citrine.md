@@ -21,7 +21,7 @@ gem: citrine
     </dl>
     <a class="gem-detail__language" href="../zh/gems/citrine.html" hreflang="zh-CN">中文: 黄水晶 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/citrine/citrine.jpg" alt="Citrine" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/citrine/citrine.jpg" alt="A rectangular step-cut gem ranges from pale yellow to smoky brown." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="citrine" current-gem-label="Citrine" />
@@ -75,9 +75,9 @@ gem: citrine
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/citrine/citrine-gallery-1.jpg" alt="Citrine" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/citrine/citrine-gallery-2.jpg" alt="Citrine" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/citrine/citrine-gallery-3.png" alt="Citrine" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/citrine/citrine-gallery-1.jpg" alt="A round brilliant-cut golden-yellow gemstone." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/citrine/citrine-gallery-2.jpg" alt="Small round faceted gems in several colors are scattered on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/citrine/citrine-gallery-3.png" alt="A cluster of orange-yellow crystals grows from a pale matrix." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

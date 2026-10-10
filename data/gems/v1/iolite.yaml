@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Iolite's strong trichroism let Viking navigators use it as a polarizing compass — the 'water sapphire'.
 images:
-  main: iolite.jpg
-  gallery: [iolite-gallery-1.jpg, iolite-gallery-2.jpg, iolite-gallery-3.jpg]
+  main:
+    src: "iolite.jpg"
+    alt:
+      zh: "两颗椭圆形刻面宝石并列，呈深蓝紫与灰紫色。"
+      en: "Two oval faceted gems sit side by side in deep blue-violet and gray-violet."
+  gallery:
+    -
+      src: "iolite-gallery-1.jpg"
+      alt:
+        zh: "一块深蓝灰色不规则粗晶体置于浅色背景上。"
+        en: "An irregular dark blue-gray rough crystal rests on a pale background."
+    -
+      src: "iolite-gallery-2.jpg"
+      alt:
+        zh: "多颗蓝紫色椭圆形与水滴形刻面宝石散放。"
+        en: "Several blue-violet oval and pear-shaped faceted gems are scattered."
+    -
+      src: "iolite-gallery-3.jpg"
+      alt:
+        zh: "一块浅蓝色半透明粗晶体立于绿色背景前。"
+        en: "A pale-blue translucent rough crystal stands against a green background."

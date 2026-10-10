@@ -35,5 +35,24 @@ history_zh: |
 history_en: |
   Heliodor takes its name from the Greek sun-god Helios; golden African crystals are collectors' favourites.
 images:
-  main: heliodor.jpg
-  gallery: [heliodor-gallery-1.png, heliodor-gallery-2.png, heliodor-gallery-3.png]
+  main:
+    src: "heliodor.jpg"
+    alt:
+      zh: "两件黄色宝石标本置于带有标签的展示盒中。"
+      en: "Two yellow gemstone specimens sit in labeled display cases."
+  gallery:
+    -
+      src: "heliodor-gallery-1.png"
+      alt:
+        zh: "一枚方形黄色主石镶于复古风格金色手镯。"
+        en: "A square yellow center stone is set in a vintage-style gold bracelet."
+    -
+      src: "heliodor-gallery-2.png"
+      alt:
+        zh: "一颗长方形明亮黄色刻面宝石置于浅灰背景上。"
+        en: "A bright yellow rectangular faceted gem rests on a light gray background."
+    -
+      src: "heliodor-gallery-3.png"
+      alt:
+        zh: "一颗方形黄色刻面宝石呈现密集的几何切面。"
+        en: "A square yellow faceted gem shows a dense geometric pattern."

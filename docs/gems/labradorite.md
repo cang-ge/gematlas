@@ -21,7 +21,7 @@ gem: labradorite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/labradorite.html" hreflang="zh-CN">中文: 拉长石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/labradorite/labradorite.png" alt="Labradorite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/labradorite/labradorite.png" alt="A polished oval stone on a dark setting shows a blue flash." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="labradorite" current-gem-label="Labradorite" />
@@ -75,8 +75,8 @@ gem: labradorite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/labradorite/labradorite-gallery-1.png" alt="Labradorite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/labradorite/labradorite-gallery-2.png" alt="Labradorite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/labradorite/labradorite-gallery-1.png" alt="A bead bracelet on a hand shows blue-green reflections." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/labradorite/labradorite-gallery-2.png" alt="A hand holds a polished oval stone with a strong blue flash." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

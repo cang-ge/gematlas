@@ -21,7 +21,7 @@ gem: tigers-eye
     </dl>
     <a class="gem-detail__language" href="../../gems/tigers-eye.html" hreflang="en">English: Tiger&#39;s Eye <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/tigers-eye/tigers-eye.jpg" alt="虎眼石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/tigers-eye/tigers-eye.jpg" alt="三块棕金色抛光 cabochon 并列摆放。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="tigers-eye" current-gem-label="虎眼石" />
@@ -75,9 +75,9 @@ gem: tigers-eye
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-1.jpg" alt="虎眼石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-2.jpg" alt="虎眼石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-3.jpg" alt="虎眼石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-1.jpg" alt="三块棕金色抛光石在浅色背景上展示。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-2.jpg" alt="一块带有明亮金棕色光带的抛光石嵌在浅色母岩上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/tigers-eye/tigers-eye-gallery-3.jpg" alt="一块金褐色粗石呈现平行的纤维状纹理。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

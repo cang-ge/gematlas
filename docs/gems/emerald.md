@@ -21,7 +21,7 @@ gem: emerald
     </dl>
     <a class="gem-detail__language" href="../zh/gems/emerald.html" hreflang="zh-CN">中文: 祖母绿 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/emerald/emerald.png" alt="Emerald" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/emerald/emerald.png" alt="A rectangular green faceted center stone sits in a gold-colored ring." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="emerald" current-gem-label="Emerald" />
@@ -75,8 +75,8 @@ gem: emerald
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/emerald/emerald-gallery-1.png" alt="Emerald" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/emerald/emerald-gallery-2.png" alt="Emerald" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/emerald/emerald-gallery-1.png" alt="A pair of green drop earrings is bordered with clear accent stones." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/emerald/emerald-gallery-2.png" alt="A necklace of green stones is laid out against a black background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

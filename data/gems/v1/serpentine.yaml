@@ -35,5 +35,19 @@ history_zh: |
 history_en: |
   Serpentine is a jade substitute ('new jade'); named for its snake-skin sheen. California state stone.
 images:
-  main: serpentine.png
-  gallery: [serpentine-gallery-1.png, serpentine-gallery-2.png]
+  main:
+    src: "serpentine.png"
+    alt:
+      zh: "一件绿色雕刻摆件呈现人物与装饰性造型。"
+      en: "A green carved ornament depicts a figure with decorative forms."
+  gallery:
+    -
+      src: "serpentine-gallery-1.png"
+      alt:
+        zh: "一组绿色雕刻摆件与白色动物形雕塑并置。"
+        en: "Green carved ornaments are displayed beside a white animal-shaped sculpture."
+    -
+      src: "serpentine-gallery-2.png"
+      alt:
+        zh: "一块浅灰绿色板状原石立在透明展示罩内。"
+        en: "A pale gray-green slab of rough stone stands inside a clear display case."

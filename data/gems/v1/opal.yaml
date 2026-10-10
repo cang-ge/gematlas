@@ -35,5 +35,24 @@ history_zh: |
 history_en: |
   Australia supplies ~95% of precious opal. Mexican fire opal and Lightning Ridge black opal are most prized; Rome ranked opal above all.
 images:
-  main: opal.jpg
-  gallery: [opal-gallery-1.jpg, opal-gallery-2.jpg, opal-gallery-3.jpg]
+  main:
+    src: "opal.jpg"
+    alt:
+      zh: "一颗椭圆形抛光宝石在深色背景上呈现多彩闪光。"
+      en: "An oval polished stone displays multicolored flashes against a dark background."
+  gallery:
+    -
+      src: "opal-gallery-1.jpg"
+      alt:
+        zh: "一枚水滴形多彩宝石吊坠悬挂在细链上。"
+        en: "A teardrop pendant with multicolored flashes hangs from a fine chain."
+    -
+      src: "opal-gallery-2.jpg"
+      alt:
+        zh: "一枚椭圆形多彩主石镶于钻石风格的戒托中。"
+        en: "An oval multicolored center stone is set in a diamond-style ring."
+    -
+      src: "opal-gallery-3.jpg"
+      alt:
+        zh: "一颗椭圆形抛光 cabochon 呈现蓝绿与橙黄色闪光。"
+        en: "An oval polished cabochon shows blue-green and orange-yellow flashes."

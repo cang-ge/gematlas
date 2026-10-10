@@ -21,7 +21,7 @@ gem: sodalite
     </dl>
     <a class="gem-detail__language" href="../../gems/sodalite.html" hreflang="en">English: Sodalite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/sodalite/sodalite.jpg" alt="方钠石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/sodalite/sodalite.jpg" alt="一块深蓝色粗石夹杂浅色脉纹，置于白色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="sodalite" current-gem-label="方钠石" />
@@ -75,9 +75,9 @@ gem: sodalite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/sodalite/sodalite-gallery-1.jpg" alt="方钠石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/sodalite/sodalite-gallery-2.jpg" alt="方钠石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/sodalite/sodalite-gallery-3.jpg" alt="方钠石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/sodalite/sodalite-gallery-1.jpg" alt="一颗蓝白相间的抛光球体置于浅色背景上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/sodalite/sodalite-gallery-2.jpg" alt="数块深蓝色碎石带有白色脉纹与不规则断面。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/sodalite/sodalite-gallery-3.jpg" alt="多块蓝灰色粗石散放在浅色背景上。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

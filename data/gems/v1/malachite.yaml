@@ -34,5 +34,19 @@ history_zh: |
 history_en: |
   Malachite has coloured paints and palaces since antiquity; St Petersburg's Malachite Hall is its zenith.
 images:
-  main: malachite.jpg
-  gallery: [malachite-gallery-1.jpg, malachite-gallery-2.jpg]
+  main:
+    src: "malachite.jpg"
+    alt:
+      zh: "一串深浅绿色圆珠首饰悬挂摆放。"
+      en: "A strand of dark- and light-green beads is displayed."
+  gallery:
+    -
+      src: "malachite-gallery-1.jpg"
+      alt:
+        zh: "一块深绿色粗糙矿石表面带有亮绿色区域。"
+        en: "A rough dark-green mineral specimen has bright-green areas."
+    -
+      src: "malachite-gallery-2.jpg"
+      alt:
+        zh: "两块抛光截面呈现鲜明的绿色同心带纹。"
+        en: "Two polished cross-sections show vivid concentric green bands."

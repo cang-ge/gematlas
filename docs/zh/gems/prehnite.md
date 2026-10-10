@@ -21,7 +21,7 @@ gem: prehnite
     </dl>
     <a class="gem-detail__language" href="../../gems/prehnite.html" hreflang="en">English: Prehnite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/prehnite/prehnite.jpg" alt="葡萄石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/prehnite/prehnite.jpg" alt="浅绿色半透明晶体覆盖在深色基质上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="prehnite" current-gem-label="葡萄石" />
@@ -75,9 +75,9 @@ gem: prehnite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/prehnite/prehnite-gallery-1.png" alt="葡萄石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/prehnite/prehnite-gallery-2.jpg" alt="葡萄石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/prehnite/prehnite-gallery-3.jpg" alt="葡萄石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/prehnite/prehnite-gallery-1.png" alt="浅色雕塑状晶体置于室内展示环境中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/prehnite/prehnite-gallery-2.jpg" alt="浅绿色圆形切片中间可见深色小型矿物。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/prehnite/prehnite-gallery-3.jpg" alt="一团浅绿色小球状晶体聚集在深色基底上。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: amber
     </dl>
     <a class="gem-detail__language" href="../zh/gems/amber.html" hreflang="zh-CN">中文: 琥珀 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/amber/amber.jpg" alt="Amber" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/amber/amber.jpg" alt="An oval orange-yellow translucent polished piece with fine surface texture." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="amber" current-gem-label="Amber" />
@@ -75,9 +75,9 @@ gem: amber
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/amber/amber-gallery-1.jpg" alt="Amber" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/amber/amber-gallery-2.jpg" alt="Amber" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/amber/amber-gallery-3.jpg" alt="Amber" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/amber/amber-gallery-1.jpg" alt="Amber-colored jewelry is displayed in a glass case." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/amber/amber-gallery-2.jpg" alt="An irregular orange-red translucent rough piece." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/amber/amber-gallery-3.jpg" alt="An irregular dark-brown rough piece with an uneven surface." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

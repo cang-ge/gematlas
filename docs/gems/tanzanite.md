@@ -21,7 +21,7 @@ gem: tanzanite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/tanzanite.html" hreflang="zh-CN">中文: 坦桑石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/tanzanite/tanzanite.jpg" alt="Tanzanite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/tanzanite/tanzanite.jpg" alt="A blue-violet heart-shaped center stone is set in a silver-colored pendant." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="tanzanite" current-gem-label="Tanzanite" />
@@ -75,8 +75,8 @@ gem: tanzanite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/tanzanite/tanzanite-gallery-1.png" alt="Tanzanite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/tanzanite/tanzanite-gallery-2.png" alt="Tanzanite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/tanzanite/tanzanite-gallery-1.png" alt="A large oval blue-violet gem is set in a diamond-style ring." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/tanzanite/tanzanite-gallery-2.png" alt="A blue-violet teardrop pendant hangs against deep-red fabric." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

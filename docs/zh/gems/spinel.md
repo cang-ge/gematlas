@@ -21,7 +21,7 @@ gem: spinel
     </dl>
     <a class="gem-detail__language" href="../../gems/spinel.html" hreflang="en">English: Spinel <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/spinel/spinel.jpg" alt="尖晶石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/spinel/spinel.jpg" alt="一枚深红色八面体晶体立在浅色基质上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="spinel" current-gem-label="尖晶石" />
@@ -75,9 +75,9 @@ gem: spinel
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/spinel/spinel-gallery-1.jpg" alt="尖晶石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/spinel/spinel-gallery-2.jpg" alt="尖晶石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/spinel/spinel-gallery-3.jpg" alt="尖晶石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/spinel/spinel-gallery-1.jpg" alt="一枚装饰华丽的十字形胸针镶有多颗彩色小石。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/spinel/spinel-gallery-2.jpg" alt="一颗粉紫色圆形刻面宝石呈现明显的台面反光。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/spinel/spinel-gallery-3.jpg" alt="一枚紫色长方形主石镶在金色戒指中央。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

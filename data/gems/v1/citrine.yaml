@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Most citrine is heat-treated amethyst. The name derives from French 'citron' (lemon); Scotland once produced natural stones.
 images:
-  main: citrine.jpg
-  gallery: [citrine-gallery-1.jpg, citrine-gallery-2.jpg, citrine-gallery-3.png]
+  main:
+    src: "citrine.jpg"
+    alt:
+      zh: "一颗浅黄至烟褐色的长方形阶梯切割宝石。"
+      en: "A rectangular step-cut gem ranges from pale yellow to smoky brown."
+  gallery:
+    -
+      src: "citrine-gallery-1.jpg"
+      alt:
+        zh: "一颗圆形明亮式切割的金黄色宝石。"
+        en: "A round brilliant-cut golden-yellow gemstone."
+    -
+      src: "citrine-gallery-2.jpg"
+      alt:
+        zh: "多颗不同颜色的圆形刻面小宝石散放在浅色背景上。"
+        en: "Small round faceted gems in several colors are scattered on a pale background."
+    -
+      src: "citrine-gallery-3.png"
+      alt:
+        zh: "一簇橙黄色晶体从浅色基质中生长出来。"
+        en: "A cluster of orange-yellow crystals grows from a pale matrix."

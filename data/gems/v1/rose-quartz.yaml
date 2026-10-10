@@ -33,5 +33,9 @@ history_zh: |
 history_en: |
   Rose quartz is the love stone; Egypt and Rome ground it for cosmetics. Large clean crystals are rare.
 images:
-  main: rose-quartz.png
+  main:
+    src: "rose-quartz.png"
+    alt:
+      zh: "一颗大型粉色椭圆形 cabochon 镶于玫瑰金色戒指中。"
+      en: "A large pink oval cabochon is set in a rose-gold-colored ring."
   gallery: []

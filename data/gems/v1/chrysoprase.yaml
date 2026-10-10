@@ -33,5 +33,9 @@ history_zh: |
 history_en: |
   Chrysoprase's apple-green comes from nickel; it is the most precious translucent quartz, collected by Frederick the Great.
 images:
-  main: chrysoprase.png
+  main:
+    src: "chrysoprase.png"
+    alt:
+      zh: "多颗绿色抛光椭圆形 cabochon 整齐排列。"
+      en: "Several polished green oval cabochons are arranged in rows."
   gallery: []

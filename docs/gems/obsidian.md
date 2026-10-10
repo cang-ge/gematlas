@@ -21,7 +21,7 @@ gem: obsidian
     </dl>
     <a class="gem-detail__language" href="../zh/gems/obsidian.html" hreflang="zh-CN">中文: 黑曜石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/obsidian/obsidian.png" alt="Obsidian" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/obsidian/obsidian.png" alt="A black bead bracelet and carved ornament rest on a calligraphy-patterned surface." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="obsidian" current-gem-label="Obsidian" />
@@ -75,8 +75,8 @@ gem: obsidian
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/obsidian/obsidian-gallery-1.png" alt="Obsidian" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/obsidian/obsidian-gallery-2.png" alt="Obsidian" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/obsidian/obsidian-gallery-1.png" alt="A black oval carved pendant stands on a wooden base." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/obsidian/obsidian-gallery-2.png" alt="A pair of polished black crescent-shaped ornaments hang side by side." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

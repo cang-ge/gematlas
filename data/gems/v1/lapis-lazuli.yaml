@@ -33,5 +33,9 @@ history_zh: |
 history_en: |
   Lapis lazuli supplied the pharaohs and Renaissance ultramarine. Afghanistan's Sar-e-Sang mine has run for 6,000 years.
 images:
-  main: lapis-lazuli.jpg
+  main:
+    src: "lapis-lazuli.jpg"
+    alt:
+      zh: "一件深蓝色抛光石质摆件带有浅色与金褐色斑纹。"
+      en: "A polished deep-blue stone ornament has pale and golden-brown markings."
   gallery: []

@@ -36,5 +36,24 @@ history_zh: |
 history_en: |
   Turquoise is among the oldest gems — sacred to Egyptian pharaohs, Native Americans, and Tibetan culture.
 images:
-  main: turquoise.jpg
-  gallery: [turquoise-gallery-1.png, turquoise-gallery-2.png, turquoise-gallery-3.png]
+  main:
+    src: "turquoise.jpg"
+    alt:
+      zh: "两件蓝绿色浮雕雕刻饰件并排放置。"
+      en: "Two blue-green relief-carved ornaments are displayed side by side."
+  gallery:
+    -
+      src: "turquoise-gallery-1.png"
+      alt:
+        zh: "两件蓝绿色圆形浮雕雕件并列摆放。"
+        en: "Two blue-green round relief carvings are arranged together."
+    -
+      src: "turquoise-gallery-2.png"
+      alt:
+        zh: "一串蓝绿色珠链垂挂，末端带有圆形吊饰。"
+        en: "A blue-green bead strand hangs with a round pendant at its end."
+    -
+      src: "turquoise-gallery-3.png"
+      alt:
+        zh: "一串蓝绿色圆珠手链环绕深色石块摆放。"
+        en: "A bracelet of blue-green round beads circles a dark stone."

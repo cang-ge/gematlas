@@ -21,7 +21,7 @@ gem: tsavorite-garnet
     </dl>
     <a class="gem-detail__language" href="../zh/gems/tsavorite-garnet.html" hreflang="zh-CN">中文: 沙弗莱石榴石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/tsavorite-garnet/tsavorite-garnet.png" alt="Tsavorite Garnet" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/tsavorite-garnet/tsavorite-garnet.png" alt="A vivid green oval faceted gemstone rests on a pale background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="tsavorite-garnet" current-gem-label="Tsavorite Garnet" />
@@ -75,9 +75,9 @@ gem: tsavorite-garnet
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-1.png" alt="Tsavorite Garnet" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-2.png" alt="Tsavorite Garnet" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-3.png" alt="Tsavorite Garnet" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-1.png" alt="A green oval center stone is set in a diamond-style ring inside a jewelry box." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-2.png" alt="A finger wears a ring with a green oval center stone." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/tsavorite-garnet/tsavorite-garnet-gallery-3.png" alt="A pair of green floral earrings is held up for display." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

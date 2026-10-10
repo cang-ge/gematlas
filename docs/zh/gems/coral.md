@@ -21,7 +21,7 @@ gem: coral
     </dl>
     <a class="gem-detail__language" href="../../gems/coral.html" hreflang="en">English: Coral (gem-grade) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/coral/coral.png" alt="珊瑚（宝石级）" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/coral/coral.png" alt="一条红色珠石与银色装饰组合的项链。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="coral" current-gem-label="珊瑚（宝石级）" />
@@ -75,9 +75,9 @@ gem: coral
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/coral/coral-gallery-1.png" alt="珊瑚（宝石级）" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/coral/coral-gallery-2.png" alt="珊瑚（宝石级）" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/coral/coral-gallery-3.png" alt="珊瑚（宝石级）" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/coral/coral-gallery-1.png" alt="多层橙红色圆珠项链，中央饰件呈金色。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/coral/coral-gallery-2.png" alt="孔雀造型胸针以红色水滴形装饰展开尾羽。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/coral/coral-gallery-3.png" alt="室内展台上展示一株发光效果的橙红色珊瑚枝状摆件。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

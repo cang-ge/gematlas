@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Rhodonite's pink carries black manganese veining; Russia made grand ornaments and it is the Massachusetts state stone.
 images:
-  main: rhodonite.jpg
-  gallery: [rhodonite-gallery-1.jpg, rhodonite-gallery-2.jpg, rhodonite-gallery-3.jpg]
+  main:
+    src: "rhodonite.jpg"
+    alt:
+      zh: "一簇鲜粉红色晶体附着于深色母岩。"
+      en: "Vivid pink crystals are attached to a dark host rock."
+  gallery:
+    -
+      src: "rhodonite-gallery-1.jpg"
+      alt:
+        zh: "一枚独立的粉红色长条晶体近景。"
+        en: "Close view of a single elongated pink crystal."
+    -
+      src: "rhodonite-gallery-2.jpg"
+      alt:
+        zh: "一块灰褐色粗石表面带有暗红与绿色斑块。"
+        en: "A gray-brown rough stone has dark-red and green patches."
+    -
+      src: "rhodonite-gallery-3.jpg"
+      alt:
+        zh: "一块较大的灰褐色岩石在蓝色背景前展示。"
+        en: "A larger gray-brown rock is displayed against a blue background."

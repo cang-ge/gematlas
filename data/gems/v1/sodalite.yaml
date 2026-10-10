@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Sodalite's blue-and-white makes it a budget lapis. Ontario's Bancroft is a leading source.
 images:
-  main: sodalite.jpg
-  gallery: [sodalite-gallery-1.jpg, sodalite-gallery-2.jpg, sodalite-gallery-3.jpg]
+  main:
+    src: "sodalite.jpg"
+    alt:
+      zh: "一块深蓝色粗石夹杂浅色脉纹，置于白色背景上。"
+      en: "A rough deep-blue stone with pale veining rests on a white background."
+  gallery:
+    -
+      src: "sodalite-gallery-1.jpg"
+      alt:
+        zh: "一颗蓝白相间的抛光球体置于浅色背景上。"
+        en: "A polished blue-and-white sphere rests on a pale background."
+    -
+      src: "sodalite-gallery-2.jpg"
+      alt:
+        zh: "数块深蓝色碎石带有白色脉纹与不规则断面。"
+        en: "Several deep-blue fragments show white veining and irregular broken faces."
+    -
+      src: "sodalite-gallery-3.jpg"
+      alt:
+        zh: "多块蓝灰色粗石散放在浅色背景上。"
+        en: "Several blue-gray rough stones are scattered on a pale background."

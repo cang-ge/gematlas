@@ -21,7 +21,7 @@ gem: chrysoberyl
     </dl>
     <a class="gem-detail__language" href="../../gems/chrysoberyl.html" hreflang="en">English: Chrysoberyl <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/chrysoberyl/chrysoberyl.jpg" alt="金绿宝石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/chrysoberyl/chrysoberyl.jpg" alt="一颗浅黄绿色半透明原石，边缘呈不规则晶面。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="chrysoberyl" current-gem-label="金绿宝石" />
@@ -75,9 +75,9 @@ gem: chrysoberyl
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-1.jpg" alt="金绿宝石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-2.jpg" alt="金绿宝石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-3.jpg" alt="金绿宝石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-1.jpg" alt="浅黄绿色不规则晶体的近景。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-2.jpg" alt="一枚金色花叶造型胸针，镶有绿色与红色小石。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/chrysoberyl/chrysoberyl-gallery-3.jpg" alt="一块深灰色粗晶体旁标有长度刻度。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

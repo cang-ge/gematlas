@@ -21,7 +21,7 @@ gem: coral
     </dl>
     <a class="gem-detail__language" href="../zh/gems/coral.html" hreflang="zh-CN">中文: 珊瑚（宝石级） <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/coral/coral.png" alt="Coral (gem-grade)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/coral/coral.png" alt="A necklace combines red beads with silver-colored ornaments." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="coral" current-gem-label="Coral (gem-grade)" />
@@ -75,9 +75,9 @@ gem: coral
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/coral/coral-gallery-1.png" alt="Coral (gem-grade)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/coral/coral-gallery-2.png" alt="Coral (gem-grade)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/coral/coral-gallery-3.png" alt="Coral (gem-grade)" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/coral/coral-gallery-1.png" alt="A multi-strand orange-red bead necklace has a gold-colored centerpiece." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/coral/coral-gallery-2.png" alt="A peacock-shaped brooch fans out red drop-shaped ornaments." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/coral/coral-gallery-3.png" alt="An orange-red branching coral display is illuminated on an indoor stand." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

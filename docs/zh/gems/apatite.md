@@ -21,7 +21,7 @@ gem: apatite
     </dl>
     <a class="gem-detail__language" href="../../gems/apatite.html" hreflang="en">English: Apatite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/apatite/apatite.png" alt="磷灰石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/apatite/apatite.png" alt="一块棕褐色、表面粗糙的矿物原石。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="apatite" current-gem-label="磷灰石" />
@@ -75,8 +75,8 @@ gem: apatite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/apatite/apatite-gallery-1.jpg" alt="磷灰石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/apatite/apatite-gallery-2.jpg" alt="磷灰石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/apatite/apatite-gallery-1.jpg" alt="多块蓝绿色晶体碎块散放在深色背景上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/apatite/apatite-gallery-2.jpg" alt="灰度显微图像呈现密集的细小颗粒状纹理。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

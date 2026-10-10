@@ -36,5 +36,19 @@ history_zh: |
 history_en: |
   Imperial topaz (yellow-orange) is most prized; ancient Egyptians mythologised its sun-island origin. Blue topaz is usually irradiated.
 images:
-  main: topaz.png
-  gallery: [topaz-gallery-1.png, topaz-gallery-2.png]
+  main:
+    src: "topaz.png"
+    alt:
+      zh: "一件黄色透雕吊坠雕出立体动物与卷曲纹饰。"
+      en: "A yellow openwork pendant is carved with a raised animal and scrollwork."
+  gallery:
+    -
+      src: "topaz-gallery-1.png"
+      alt:
+        zh: "浅绿色长形吊坠刻有立体人物纹饰。"
+        en: "A pale-green elongated pendant is carved with a raised figure."
+    -
+      src: "topaz-gallery-2.png"
+      alt:
+        zh: "浅绿色长方形吊坠雕有鸟形图案。"
+        en: "A pale-green rectangular pendant is carved with a bird motif."

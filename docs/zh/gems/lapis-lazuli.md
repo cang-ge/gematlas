@@ -21,7 +21,7 @@ gem: lapis-lazuli
     </dl>
     <a class="gem-detail__language" href="../../gems/lapis-lazuli.html" hreflang="en">English: Lapis Lazuli <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/lapis-lazuli/lapis-lazuli.jpg" alt="青金石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/lapis-lazuli/lapis-lazuli.jpg" alt="一件深蓝色抛光石质摆件带有浅色与金褐色斑纹。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="lapis-lazuli" current-gem-label="青金石" />

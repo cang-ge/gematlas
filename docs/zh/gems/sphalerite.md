@@ -21,7 +21,7 @@ gem: sphalerite
     </dl>
     <a class="gem-detail__language" href="../../gems/sphalerite.html" hreflang="en">English: Sphalerite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/sphalerite/sphalerite.jpg" alt="闪锌矿" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/sphalerite/sphalerite.jpg" alt="多颗橙黄、红褐与黄绿色圆形刻面宝石散布在深色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="sphalerite" current-gem-label="闪锌矿" />
@@ -75,8 +75,8 @@ gem: sphalerite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/sphalerite/sphalerite-gallery-1.png" alt="闪锌矿" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/sphalerite/sphalerite-gallery-2.png" alt="闪锌矿" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/sphalerite/sphalerite-gallery-1.png" alt="另一组色彩各异的圆形刻面宝石在黑底上排列。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/sphalerite/sphalerite-gallery-2.png" alt="一块银灰色金属光泽的粗糙矿石置于浅色背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

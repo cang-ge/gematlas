@@ -21,7 +21,7 @@ gem: amazonite
     </dl>
     <a class="gem-detail__language" href="../../gems/amazonite.html" hreflang="en">English: Amazonite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/amazonite/amazonite.jpg" alt="天河石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/amazonite/amazonite.jpg" alt="圆形蓝绿色宝石镶于吊坠，悬在渐变色背景前。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="amazonite" current-gem-label="天河石" />
@@ -75,9 +75,9 @@ gem: amazonite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/amazonite/amazonite-gallery-1.jpg" alt="天河石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/amazonite/amazonite-gallery-2.png" alt="天河石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/amazonite/amazonite-gallery-3.png" alt="天河石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/amazonite/amazonite-gallery-1.jpg" alt="一串蓝绿色圆珠手链放在绿叶上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/amazonite/amazonite-gallery-2.png" alt="蓝绿色圆珠与雕刻吊坠的局部特写。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/amazonite/amazonite-gallery-3.png" alt="一对水滴形蓝绿色耳坠，边缘镶有小颗粒。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

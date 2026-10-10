@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Chrysoberyl is famous for cat's-eye (cymophane) and alexandrite; it ranks a hard 8.5.
 images:
-  main: chrysoberyl.jpg
-  gallery: [chrysoberyl-gallery-1.jpg, chrysoberyl-gallery-2.jpg, chrysoberyl-gallery-3.jpg]
+  main:
+    src: "chrysoberyl.jpg"
+    alt:
+      zh: "一颗浅黄绿色半透明原石，边缘呈不规则晶面。"
+      en: "A pale yellow-green translucent rough stone with irregular faces."
+  gallery:
+    -
+      src: "chrysoberyl-gallery-1.jpg"
+      alt:
+        zh: "浅黄绿色不规则晶体的近景。"
+        en: "Close view of an irregular pale yellow-green crystal."
+    -
+      src: "chrysoberyl-gallery-2.jpg"
+      alt:
+        zh: "一枚金色花叶造型胸针，镶有绿色与红色小石。"
+        en: "A gold floral brooch is set with small green and red stones."
+    -
+      src: "chrysoberyl-gallery-3.jpg"
+      alt:
+        zh: "一块深灰色粗晶体旁标有长度刻度。"
+        en: "A dark gray rough crystal is shown beside a length scale."

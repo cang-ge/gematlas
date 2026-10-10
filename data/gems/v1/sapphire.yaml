@@ -37,5 +37,19 @@ history_zh: |
 history_en: |
   Kashmir cornflower blue is the apex of sapphire colour; Sri Lanka is famed for star sapphires. Kate Middleton's sapphire engagement ring reignited global demand.
 images:
-  main: sapphire.png
-  gallery: [sapphire-gallery-1.png, sapphire-gallery-2.png]
+  main:
+    src: "sapphire.png"
+    alt:
+      zh: "一颗深蓝色圆形刻面宝石由镊子夹持。"
+      en: "A deep-blue round faceted gemstone is held in tweezers."
+  gallery:
+    -
+      src: "sapphire-gallery-1.png"
+      alt:
+        zh: "一颗蓝色椭圆形主石镶于透明小石环绕的戒指中。"
+        en: "A blue oval center stone is surrounded by clear accents in a ring."
+    -
+      src: "sapphire-gallery-2.png"
+      alt:
+        zh: "一枚方形蓝色主石镶于带黄色与透明小石的戒指中。"
+        en: "A square blue center stone is set in a ring with yellow and clear accents."

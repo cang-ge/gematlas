@@ -33,5 +33,19 @@ history_zh: |
 history_en: |
   Found near Arusha in 1967 and promoted by Tiffany. With a single source worldwide, it is exceptionally rare.
 images:
-  main: tanzanite.jpg
-  gallery: [tanzanite-gallery-1.png, tanzanite-gallery-2.png]
+  main:
+    src: "tanzanite.jpg"
+    alt:
+      zh: "一枚蓝紫色心形主石镶于银色项链吊坠中。"
+      en: "A blue-violet heart-shaped center stone is set in a silver-colored pendant."
+  gallery:
+    -
+      src: "tanzanite-gallery-1.png"
+      alt:
+        zh: "一枚大型椭圆蓝紫色宝石镶于钻石风格戒指中。"
+        en: "A large oval blue-violet gem is set in a diamond-style ring."
+    -
+      src: "tanzanite-gallery-2.png"
+      alt:
+        zh: "蓝紫色水滴形宝石吊坠悬于深红色织物背景前。"
+        en: "A blue-violet teardrop pendant hangs against deep-red fabric."

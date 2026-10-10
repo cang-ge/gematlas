@@ -4,6 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {
   GemSchema,
+  GemImage,
   CrystalSystemsFile,
   MohsScaleFile,
   GradingTopicsFile,
@@ -12,6 +13,7 @@ import {
   GalleryTopicsFile,
   MaisonWorksFile,
 } from '../scripts/build/schema'
+import { escapeHtml } from '../scripts/build/escape-html'
 import { GEM_COMPARISON_DATA } from '../docs/.vitepress/theme/data/gem-comparison.generated'
 
 const GEM_DIR = 'data/gems/v1'
@@ -42,17 +44,57 @@ describe('Gem YAML validation', () => {
       const raw = yaml.load(fs.readFileSync(path.join(GEM_DIR, file), 'utf8'))
       const gem = GemSchema.parse(raw)
       const imageNames = [gem.images?.main, ...(gem.images?.gallery ?? [])].filter(
-        (image): image is string => Boolean(image),
+        (image): image is NonNullable<typeof image> => Boolean(image),
       )
 
-      for (const imageName of imageNames) {
-        const imagePath = path.join(GEM_IMAGES_DIR, gem.id, imageName)
-        expect(fs.existsSync(imagePath), `${file}: missing ${imageName}`).toBe(true)
-        const extension = path.extname(imageName).toLowerCase()
+      for (const image of imageNames) {
+        const imagePath = path.join(GEM_IMAGES_DIR, gem.id, image.src)
+        expect(fs.existsSync(imagePath), `${file}: missing ${image.src}`).toBe(true)
+        const extension = path.extname(image.src).toLowerCase()
         const expected = extension === '.png' ? 'png' : extension === '.jpg' || extension === '.jpeg' ? 'jpg' : 'other'
-        expect(imageSignature(imagePath), `${file}: ${imageName} has the wrong file signature`).toBe(expected)
+        expect(imageSignature(imagePath), `${file}: ${image.src} has the wrong file signature`).toBe(expected)
       }
     }
+  })
+
+  it('all reviewed gem image records retain bilingual descriptions', () => {
+    const gemFiles = fs.readdirSync(GEM_DIR).filter(file => file.endsWith('.yaml'))
+    const images = gemFiles.flatMap(file => {
+      const raw = yaml.load(fs.readFileSync(path.join(GEM_DIR, file), 'utf8'))
+      const gem = GemSchema.parse(raw)
+      return [gem.images?.main, ...(gem.images?.gallery ?? [])].filter(
+        (image): image is NonNullable<typeof image> => Boolean(image),
+      )
+    })
+    expect(gemFiles).toHaveLength(60)
+    expect(images).toHaveLength(181)
+    expect(images.every(image => image.alt.zh.trim() && image.alt.en.trim())).toBe(true)
+  })
+
+  it('image records require non-empty Chinese and English alt text', () => {
+    const valid = { src: 'ruby.png', alt: { zh: '红色刻面宝石', en: 'Red faceted gemstone' } }
+    expect(GemImage.safeParse(valid).success).toBe(true)
+    expect(GemImage.safeParse({ ...valid, alt: { en: valid.alt.en } }).success).toBe(false)
+    expect(GemImage.safeParse({ ...valid, alt: { zh: valid.alt.zh } }).success).toBe(false)
+    expect(GemImage.safeParse({ ...valid, alt: { ...valid.alt, zh: '   ' } }).success).toBe(false)
+    expect(GemImage.safeParse({ ...valid, src: '' }).success).toBe(false)
+  })
+
+  it('generated gem pages use locale-specific descriptive alt text', () => {
+    const zh = fs.readFileSync(path.join('docs', 'zh', 'gems', 'ruby.md'), 'utf8')
+    const en = fs.readFileSync(path.join('docs', 'gems', 'ruby.md'), 'utf8')
+    const ruby = GemSchema.parse(yaml.load(fs.readFileSync(path.join(GEM_DIR, 'ruby.yaml'), 'utf8')))
+    expect(zh).toContain(`alt="${ruby.images?.main?.alt.zh}"`)
+    expect(en).toContain(`alt="${ruby.images?.main?.alt.en}"`)
+    expect(zh).toContain(`alt="${ruby.images?.gallery?.[0].alt.zh}"`)
+    expect(en).toContain(`alt="${ruby.images?.gallery?.[0].alt.en}"`)
+    expect(zh).not.toContain('宝石图像参考 01')
+    expect(en).not.toContain('visual reference 01')
+  })
+
+  it('HTML-escapes image alt text before page insertion', () => {
+    expect(escapeHtml(`A&B <gem> "cut" 'sample'`)).toBe('A&amp;B &lt;gem&gt; &quot;cut&quot; &#39;sample&#39;')
+    expect(escapeHtml('')).toBe('—')
   })
 
   it('comparison projection covers every validated gem record', () => {

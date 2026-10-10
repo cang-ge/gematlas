@@ -21,7 +21,7 @@ gem: kyanite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/kyanite.html" hreflang="zh-CN">中文: 蓝晶石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/kyanite/kyanite.jpg" alt="Kyanite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/kyanite/kyanite.jpg" alt="Small blue-green rectangular stones are scattered on a pale background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="kyanite" current-gem-label="Kyanite" />
@@ -75,7 +75,7 @@ gem: kyanite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/kyanite/kyanite-gallery-1.jpg" alt="Kyanite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/kyanite/kyanite-gallery-1.jpg" alt="A slender bright-blue crystal lies on a brown wooden surface." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

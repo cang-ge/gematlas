@@ -21,7 +21,7 @@ gem: charoite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/charoite.html" hreflang="zh-CN">中文: 紫硅碱钙石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/charoite/charoite.png" alt="Charoite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/charoite/charoite.png" alt="Three rough pale-to-deep purple stones rest on a dark surface." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="charoite" current-gem-label="Charoite" />

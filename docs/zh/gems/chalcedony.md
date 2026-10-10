@@ -21,7 +21,7 @@ gem: chalcedony
     </dl>
     <a class="gem-detail__language" href="../../gems/chalcedony.html" hreflang="en">English: Chalcedony / Agate <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/chalcedony/chalcedony.png" alt="玉髓 / 玛瑙" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/chalcedony/chalcedony.png" alt="一颗红橙色椭圆形弧面宝石，由手指托举。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="chalcedony" current-gem-label="玉髓 / 玛瑙" />
@@ -75,9 +75,9 @@ gem: chalcedony
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-1.png" alt="玉髓 / 玛瑙" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-2.png" alt="玉髓 / 玛瑙" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-3.png" alt="玉髓 / 玛瑙" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-1.png" alt="水滴形透明吊坠内可见树枝状深色包裹图案。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-2.png" alt="两只乳白半透明的圆形手镯并列摆放。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/chalcedony/chalcedony-gallery-3.png" alt="一枚竖长形浅色雕刻吊坠，表面带有立体纹饰。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

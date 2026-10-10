@@ -21,7 +21,7 @@ gem: moonstone
     </dl>
     <a class="gem-detail__language" href="../zh/gems/moonstone.html" hreflang="zh-CN">中文: 月光石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/moonstone/moonstone.png" alt="Moonstone" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/moonstone/moonstone.png" alt="A pale prismatic crystal stands against a dark background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="moonstone" current-gem-label="Moonstone" />
@@ -75,9 +75,9 @@ gem: moonstone
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/moonstone/moonstone-gallery-1.jpg" alt="Moonstone" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/moonstone/moonstone-gallery-2.jpg" alt="Moonstone" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/moonstone/moonstone-gallery-3.jpg" alt="Moonstone" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/moonstone/moonstone-gallery-1.jpg" alt="A milky translucent rough stone is held between fingers." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/moonstone/moonstone-gallery-2.jpg" alt="A milky-white oval polished cabochon rests on a light gray background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/moonstone/moonstone-gallery-3.jpg" alt="A gray-white rough crystal shows a blue sheen across its surface." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

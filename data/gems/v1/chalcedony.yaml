@@ -36,5 +36,24 @@ history_zh: |
 history_en: |
   Chalcedony is the microcrystalline quartz family (agate, carnelian, blue chalcedony). Rome used it for intaglio seals.
 images:
-  main: chalcedony.png
-  gallery: [chalcedony-gallery-1.png, chalcedony-gallery-2.png, chalcedony-gallery-3.png]
+  main:
+    src: "chalcedony.png"
+    alt:
+      zh: "一颗红橙色椭圆形弧面宝石，由手指托举。"
+      en: "A polished red-orange oval cabochon is held between fingers."
+  gallery:
+    -
+      src: "chalcedony-gallery-1.png"
+      alt:
+        zh: "水滴形透明吊坠内可见树枝状深色包裹图案。"
+        en: "A clear teardrop pendant contains a dark branch-like pattern."
+    -
+      src: "chalcedony-gallery-2.png"
+      alt:
+        zh: "两只乳白半透明的圆形手镯并列摆放。"
+        en: "Two milky translucent bangles are arranged side by side."
+    -
+      src: "chalcedony-gallery-3.png"
+      alt:
+        zh: "一枚竖长形浅色雕刻吊坠，表面带有立体纹饰。"
+        en: "A long pale pendant has a raised carved motif."

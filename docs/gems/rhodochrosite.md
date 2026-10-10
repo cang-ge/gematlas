@@ -21,7 +21,7 @@ gem: rhodochrosite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/rhodochrosite.html" hreflang="zh-CN">中文: 菱锰矿 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/rhodochrosite/rhodochrosite.jpg" alt="Rhodochrosite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/rhodochrosite/rhodochrosite.jpg" alt="Pink crystals cluster on a dark gray host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="rhodochrosite" current-gem-label="Rhodochrosite" />
@@ -75,9 +75,9 @@ gem: rhodochrosite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-1.png" alt="Rhodochrosite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-2.jpg" alt="Rhodochrosite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-3.jpg" alt="Rhodochrosite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-1.png" alt="A cluster of vivid pink bladed crystals radiates outward." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-2.jpg" alt="Close view of a reddish-orange translucent crystal." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/rhodochrosite/rhodochrosite-gallery-3.jpg" alt="A pale pink rough crystal has an irregular surface." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

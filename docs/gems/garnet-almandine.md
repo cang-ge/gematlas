@@ -21,7 +21,7 @@ gem: garnet-almandine
     </dl>
     <a class="gem-detail__language" href="../zh/gems/garnet-almandine.html" hreflang="zh-CN">中文: 铁铝榴石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-almandine/garnet-almandine.jpg" alt="Almandine (Garnet)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-almandine/garnet-almandine.jpg" alt="Several deep reddish-brown faceted crystals are embedded in gray host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="garnet-almandine" current-gem-label="Almandine (Garnet)" />
@@ -75,9 +75,9 @@ gem: garnet-almandine
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-1.jpg" alt="Almandine (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-2.jpg" alt="Almandine (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-3.jpg" alt="Almandine (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-1.jpg" alt="A gold-toned antique brooch is set with red and green stones." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-2.jpg" alt="Several deep-red crystals project from a pale mineral matrix." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/garnet-almandine/garnet-almandine-gallery-3.jpg" alt="A small brown-red gem is shown beside a “1 ct” size reference." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

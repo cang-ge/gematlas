@@ -21,7 +21,7 @@ gem: pyrite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/pyrite.html" hreflang="zh-CN">中文: 黄铁矿 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/pyrite/pyrite.png" alt="Pyrite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/pyrite/pyrite.png" alt="Golden brass-colored crystals cluster densely with a metallic sheen." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="pyrite" current-gem-label="Pyrite" />

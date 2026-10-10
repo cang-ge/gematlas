@@ -21,7 +21,7 @@ gem: fluorite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/fluorite.html" hreflang="zh-CN">中文: 萤石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/fluorite/fluorite.png" alt="Fluorite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/fluorite/fluorite.png" alt="A cluster of blue-purple layered crystals fans outward." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="fluorite" current-gem-label="Fluorite" />
@@ -75,9 +75,9 @@ gem: fluorite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/fluorite/fluorite-gallery-1.png" alt="Fluorite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/fluorite/fluorite-gallery-2.png" alt="Fluorite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/fluorite/fluorite-gallery-3.png" alt="Fluorite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/fluorite/fluorite-gallery-1.png" alt="A blue crystal with an orange-yellow area grows on a dark matrix." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/fluorite/fluorite-gallery-2.png" alt="A translucent blue-green crystal forms stepped cubic faces." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/fluorite/fluorite-gallery-3.png" alt="A cluster of pale-pink translucent crystals forms layered plates." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

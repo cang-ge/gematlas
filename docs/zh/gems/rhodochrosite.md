@@ -21,7 +21,7 @@ gem: rhodochrosite
     </dl>
     <a class="gem-detail__language" href="../../gems/rhodochrosite.html" hreflang="en">English: Rhodochrosite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/rhodochrosite/rhodochrosite.jpg" alt="菱锰矿" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/rhodochrosite/rhodochrosite.jpg" alt="粉红色晶体簇生在深灰色母岩上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="rhodochrosite" current-gem-label="菱锰矿" />
@@ -75,9 +75,9 @@ gem: rhodochrosite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-1.png" alt="菱锰矿" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-2.jpg" alt="菱锰矿" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-3.jpg" alt="菱锰矿" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-1.png" alt="一簇亮粉色片状晶体向外放射。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-2.jpg" alt="红橙色半透明晶体的局部近景。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/rhodochrosite/rhodochrosite-gallery-3.jpg" alt="一块浅粉红色粗晶体呈现不规则表面。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

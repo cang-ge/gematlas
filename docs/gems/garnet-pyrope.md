@@ -21,7 +21,7 @@ gem: garnet-pyrope
     </dl>
     <a class="gem-detail__language" href="../zh/gems/garnet-pyrope.html" hreflang="zh-CN">中文: 镁铝榴石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-pyrope/garnet-pyrope.png" alt="Pyrope (Garnet)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-pyrope/garnet-pyrope.png" alt="Two rows of round faceted gems range from pink to purplish red." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="garnet-pyrope" current-gem-label="Pyrope (Garnet)" />

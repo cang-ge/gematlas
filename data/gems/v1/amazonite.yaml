@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Amazonite is named for the Amazon (erroneously); its blue-green checkerboard is distinctive. Used in ancient Egypt.
 images:
-  main: amazonite.jpg
-  gallery: [amazonite-gallery-1.jpg, amazonite-gallery-2.png, amazonite-gallery-3.png]
+  main:
+    src: "amazonite.jpg"
+    alt:
+      zh: "圆形蓝绿色宝石镶于吊坠，悬在渐变色背景前。"
+      en: "A round blue-green stone is set in a pendant against a gradient background."
+  gallery:
+    -
+      src: "amazonite-gallery-1.jpg"
+      alt:
+        zh: "一串蓝绿色圆珠手链放在绿叶上。"
+        en: "A bracelet of blue-green round beads rests on green leaves."
+    -
+      src: "amazonite-gallery-2.png"
+      alt:
+        zh: "蓝绿色圆珠与雕刻吊坠的局部特写。"
+        en: "Close-up of blue-green beads beside a carved pendant."
+    -
+      src: "amazonite-gallery-3.png"
+      alt:
+        zh: "一对水滴形蓝绿色耳坠，边缘镶有小颗粒。"
+        en: "A pair of blue-green drop earrings edged with small accent stones."

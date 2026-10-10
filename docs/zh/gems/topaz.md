@@ -21,7 +21,7 @@ gem: topaz
     </dl>
     <a class="gem-detail__language" href="../../gems/topaz.html" hreflang="en">English: Topaz <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/topaz/topaz.png" alt="黄玉" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/topaz/topaz.png" alt="一件黄色透雕吊坠雕出立体动物与卷曲纹饰。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="topaz" current-gem-label="黄玉" />
@@ -75,8 +75,8 @@ gem: topaz
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/topaz/topaz-gallery-1.png" alt="黄玉" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/topaz/topaz-gallery-2.png" alt="黄玉" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/topaz/topaz-gallery-1.png" alt="浅绿色长形吊坠刻有立体人物纹饰。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/topaz/topaz-gallery-2.png" alt="浅绿色长方形吊坠雕有鸟形图案。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

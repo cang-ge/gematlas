@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Pink beryl named in 1910 for banker J.P. Morgan, a noted gem collector.
 images:
-  main: morganite.png
-  gallery: [morganite-gallery-1.jpg, morganite-gallery-2.jpg, morganite-gallery-3.jpg]
+  main:
+    src: "morganite.png"
+    alt:
+      zh: "粉色晶体簇生在白色母岩上。"
+      en: "Pink crystals cluster on a white host rock."
+  gallery:
+    -
+      src: "morganite-gallery-1.jpg"
+      alt:
+        zh: "多颗浅粉色刻面宝石散放在浅色桌面上。"
+        en: "Several pale-pink faceted gems are scattered on a light surface."
+    -
+      src: "morganite-gallery-2.jpg"
+      alt:
+        zh: "更多浅粉色透明刻面小宝石聚集摆放。"
+        en: "A group of pale-pink transparent faceted stones is arranged together."
+    -
+      src: "morganite-gallery-3.jpg"
+      alt:
+        zh: "一大簇淡粉色晶体横向铺展。"
+        en: "A broad cluster of pale-pink crystals spreads across the frame."

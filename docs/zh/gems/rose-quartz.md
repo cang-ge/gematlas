@@ -21,7 +21,7 @@ gem: rose-quartz
     </dl>
     <a class="gem-detail__language" href="../../gems/rose-quartz.html" hreflang="en">English: Rose Quartz <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/rose-quartz/rose-quartz.png" alt="粉晶" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/rose-quartz/rose-quartz.png" alt="一颗大型粉色椭圆形 cabochon 镶于玫瑰金色戒指中。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="rose-quartz" current-gem-label="粉晶" />

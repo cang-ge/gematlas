@@ -21,7 +21,7 @@ gem: dioptase
     </dl>
     <a class="gem-detail__language" href="../../gems/dioptase.html" hreflang="en">English: Dioptase <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/dioptase/dioptase.jpg" alt="透视石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/dioptase/dioptase.jpg" alt="多枚鲜绿色晶体嵌在浅色母岩上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="dioptase" current-gem-label="透视石" />
@@ -75,8 +75,8 @@ gem: dioptase
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/dioptase/dioptase-gallery-1.jpg" alt="透视石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/dioptase/dioptase-gallery-2.jpg" alt="透视石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/dioptase/dioptase-gallery-1.jpg" alt="数枚绿色晶体簇生于白色基质上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/dioptase/dioptase-gallery-2.jpg" alt="一枚蓝绿色晶体置于浅灰色基质近处。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

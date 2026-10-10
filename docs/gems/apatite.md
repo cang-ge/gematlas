@@ -21,7 +21,7 @@ gem: apatite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/apatite.html" hreflang="zh-CN">中文: 磷灰石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/apatite/apatite.png" alt="Apatite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/apatite/apatite.png" alt="A rough brown mineral specimen with an uneven surface." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="apatite" current-gem-label="Apatite" />
@@ -75,8 +75,8 @@ gem: apatite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/apatite/apatite-gallery-1.jpg" alt="Apatite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/apatite/apatite-gallery-2.jpg" alt="Apatite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/apatite/apatite-gallery-1.jpg" alt="Several blue-green crystal fragments are arranged on a dark background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/apatite/apatite-gallery-2.jpg" alt="A grayscale micrograph shows a dense, fine-grained texture." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

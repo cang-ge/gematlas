@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Almandine is the common red garnet; medieval lapidaries coined 'garnet' from pomegranate seeds.
 images:
-  main: garnet-almandine.jpg
-  gallery: [garnet-almandine-gallery-1.jpg, garnet-almandine-gallery-2.jpg, garnet-almandine-gallery-3.jpg]
+  main:
+    src: "garnet-almandine.jpg"
+    alt:
+      zh: "多枚深红褐色刻面晶体嵌在灰色母岩中。"
+      en: "Several deep reddish-brown faceted crystals are embedded in gray host rock."
+  gallery:
+    -
+      src: "garnet-almandine-gallery-1.jpg"
+      alt:
+        zh: "一枚金色古典胸针镶有多颗红色与绿色小石。"
+        en: "A gold-toned antique brooch is set with red and green stones."
+    -
+      src: "garnet-almandine-gallery-2.jpg"
+      alt:
+        zh: "几枚深红色晶体从浅色矿物基质中突出。"
+        en: "Several deep-red crystals project from a pale mineral matrix."
+    -
+      src: "garnet-almandine-gallery-3.jpg"
+      alt:
+        zh: "一颗小型棕红色宝石与“1 ct”标记并列作尺寸参照。"
+        en: "A small brown-red gem is shown beside a “1 ct” size reference."

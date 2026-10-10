@@ -21,7 +21,7 @@ gem: rhodonite
     </dl>
     <a class="gem-detail__language" href="../../gems/rhodonite.html" hreflang="en">English: Rhodonite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/rhodonite/rhodonite.jpg" alt="蔷薇辉石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/rhodonite/rhodonite.jpg" alt="一簇鲜粉红色晶体附着于深色母岩。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="rhodonite" current-gem-label="蔷薇辉石" />
@@ -75,9 +75,9 @@ gem: rhodonite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-1.jpg" alt="蔷薇辉石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-2.jpg" alt="蔷薇辉石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-3.jpg" alt="蔷薇辉石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-1.jpg" alt="一枚独立的粉红色长条晶体近景。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-2.jpg" alt="一块灰褐色粗石表面带有暗红与绿色斑块。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/rhodonite/rhodonite-gallery-3.jpg" alt="一块较大的灰褐色岩石在蓝色背景前展示。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

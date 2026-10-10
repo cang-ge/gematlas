@@ -38,5 +38,24 @@ history_zh: |
 history_en: |
   Amber fossilises ancient resin, preserving insects and plants. Baltic amber was traded to Rome and China since antiquity.
 images:
-  main: amber.jpg
-  gallery: [amber-gallery-1.jpg, amber-gallery-2.jpg, amber-gallery-3.jpg]
+  main:
+    src: "amber.jpg"
+    alt:
+      zh: "橙黄色半透明椭圆形抛光琥珀，表面可见细小纹理。"
+      en: "An oval orange-yellow translucent polished piece with fine surface texture."
+  gallery:
+    -
+      src: "amber-gallery-1.jpg"
+      alt:
+        zh: "展示柜中陈列多件琥珀色珠宝。"
+        en: "Amber-colored jewelry is displayed in a glass case."
+    -
+      src: "amber-gallery-2.jpg"
+      alt:
+        zh: "一块橙红色半透明的不规则原石。"
+        en: "An irregular orange-red translucent rough piece."
+    -
+      src: "amber-gallery-3.jpg"
+      alt:
+        zh: "一块深褐色、不规则且表面起伏的原石。"
+        en: "An irregular dark-brown rough piece with an uneven surface."

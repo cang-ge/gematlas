@@ -32,5 +32,19 @@ history_zh: |
 history_en: |
   Rock crystal was long thought to be frozen ice (Greek 'krystallos'). Distributed worldwide.
 images:
-  main: rock-crystal.png
-  gallery: [rock-crystal-gallery-1.png, rock-crystal-gallery-2.png]
+  main:
+    src: "rock-crystal.png"
+    alt:
+      zh: "一枚透明水滴形刻面吊坠悬挂在深色背景前。"
+      en: "A clear faceted teardrop pendant hangs against a dark background."
+  gallery:
+    -
+      src: "rock-crystal-gallery-1.png"
+      alt:
+        zh: "多枚透明尖头晶体簇生在浅褐色基质上。"
+        en: "Several clear pointed crystals cluster on a light-brown matrix."
+    -
+      src: "rock-crystal-gallery-2.png"
+      alt:
+        zh: "一组蓝色圆形刻面宝石在黑色背景上排列。"
+        en: "A group of blue round faceted stones is arranged against black."

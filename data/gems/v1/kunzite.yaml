@@ -35,5 +35,24 @@ history_zh: |
 history_en: |
   Kunzite was named in 1902 by Tiffany's gemologist G.F. Kunz — a rising star among pink gems.
 images:
-  main: kunzite.jpg
-  gallery: [kunzite-gallery-1.jpg, kunzite-gallery-2.jpg, kunzite-gallery-3.jpg]
+  main:
+    src: "kunzite.jpg"
+    alt:
+      zh: "一颗紫粉色长方形刻面宝石放在展示托座上。"
+      en: "A rectangular pink-violet faceted gem sits on a display stand."
+  gallery:
+    -
+      src: "kunzite-gallery-1.jpg"
+      alt:
+        zh: "一块浅粉紫色粗晶体呈片状断面。"
+        en: "A pale pink-violet rough crystal has broad planar faces."
+    -
+      src: "kunzite-gallery-2.jpg"
+      alt:
+        zh: "紫外光下的粗晶体发出紫色荧光。"
+        en: "A rough crystal fluoresces purple under ultraviolet light."
+    -
+      src: "kunzite-gallery-3.jpg"
+      alt:
+        zh: "一块细长的浅紫粉色晶体横置展示。"
+        en: "A long pale lilac-pink crystal is displayed horizontally."

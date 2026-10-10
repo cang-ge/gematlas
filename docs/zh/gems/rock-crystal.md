@@ -21,7 +21,7 @@ gem: rock-crystal
     </dl>
     <a class="gem-detail__language" href="../../gems/rock-crystal.html" hreflang="en">English: Rock Crystal <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/rock-crystal/rock-crystal.png" alt="水晶" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/rock-crystal/rock-crystal.png" alt="一枚透明水滴形刻面吊坠悬挂在深色背景前。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="rock-crystal" current-gem-label="水晶" />
@@ -75,8 +75,8 @@ gem: rock-crystal
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/rock-crystal/rock-crystal-gallery-1.png" alt="水晶" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/rock-crystal/rock-crystal-gallery-2.png" alt="水晶" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/rock-crystal/rock-crystal-gallery-1.png" alt="多枚透明尖头晶体簇生在浅褐色基质上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/rock-crystal/rock-crystal-gallery-2.png" alt="一组蓝色圆形刻面宝石在黑色背景上排列。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

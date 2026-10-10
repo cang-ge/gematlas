@@ -33,5 +33,14 @@ history_zh: |
 history_en: |
   Sunstone's golden flash (aventurescence) comes from hematite/copper platelets; Oregon copper sunstone is celebrated.
 images:
-  main: sunstone.png
-  gallery: [sunstone-gallery-1.png]
+  main:
+    src: "sunstone.png"
+    alt:
+      zh: "一串橙粉色圆珠手链绕在手掌上。"
+      en: "An orange-pink bead bracelet is looped around a hand."
+  gallery:
+    -
+      src: "sunstone-gallery-1.png"
+      alt:
+        zh: "一枚橙色椭圆形抛光石镶于水滴形金属吊坠中。"
+        en: "An orange oval polished stone is set in a teardrop metal pendant."

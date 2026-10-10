@@ -38,5 +38,19 @@ history_zh: |
 history_en: |
   Apatite forms human bones and teeth; gem apatite is sought for its Paraíba-like blue.
 images:
-  main: apatite.png
-  gallery: [apatite-gallery-1.jpg, apatite-gallery-2.jpg]
+  main:
+    src: "apatite.png"
+    alt:
+      zh: "一块棕褐色、表面粗糙的矿物原石。"
+      en: "A rough brown mineral specimen with an uneven surface."
+  gallery:
+    -
+      src: "apatite-gallery-1.jpg"
+      alt:
+        zh: "多块蓝绿色晶体碎块散放在深色背景上。"
+        en: "Several blue-green crystal fragments are arranged on a dark background."
+    -
+      src: "apatite-gallery-2.jpg"
+      alt:
+        zh: "灰度显微图像呈现密集的细小颗粒状纹理。"
+        en: "A grayscale micrograph shows a dense, fine-grained texture."

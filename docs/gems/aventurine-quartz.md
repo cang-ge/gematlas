@@ -21,7 +21,7 @@ gem: aventurine-quartz
     </dl>
     <a class="gem-detail__language" href="../zh/gems/aventurine-quartz.html" hreflang="zh-CN">中文: 东陵石 / 砂金石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/aventurine-quartz/aventurine-quartz.png" alt="Aventurine Quartz" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/aventurine-quartz/aventurine-quartz.png" alt="A polished pale-green bangle is shown against a black background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="aventurine-quartz" current-gem-label="Aventurine Quartz" />
@@ -75,7 +75,7 @@ gem: aventurine-quartz
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/aventurine-quartz/aventurine-quartz-gallery-1.png" alt="Aventurine Quartz" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/aventurine-quartz/aventurine-quartz-gallery-1.png" alt="A strand of green beads circles a brown-gray stone." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

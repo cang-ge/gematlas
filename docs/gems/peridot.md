@@ -21,7 +21,7 @@ gem: peridot
     </dl>
     <a class="gem-detail__language" href="../zh/gems/peridot.html" hreflang="zh-CN">中文: 橄榄石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/peridot/peridot.png" alt="Peridot" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/peridot/peridot.png" alt="A vivid green prismatic crystal is embedded in dark host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="peridot" current-gem-label="Peridot" />

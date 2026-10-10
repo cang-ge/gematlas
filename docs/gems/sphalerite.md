@@ -21,7 +21,7 @@ gem: sphalerite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/sphalerite.html" hreflang="zh-CN">中文: 闪锌矿 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/sphalerite/sphalerite.jpg" alt="Sphalerite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/sphalerite/sphalerite.jpg" alt="Round faceted gems in orange, reddish brown, and yellow-green are scattered on a dark background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="sphalerite" current-gem-label="Sphalerite" />
@@ -75,8 +75,8 @@ gem: sphalerite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/sphalerite/sphalerite-gallery-1.png" alt="Sphalerite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/sphalerite/sphalerite-gallery-2.png" alt="Sphalerite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/sphalerite/sphalerite-gallery-1.png" alt="Another group of colorful round faceted gems is arranged on black." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/sphalerite/sphalerite-gallery-2.png" alt="A rough silvery-gray mineral specimen with metallic luster rests on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

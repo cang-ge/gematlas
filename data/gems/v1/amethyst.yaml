@@ -34,5 +34,9 @@ history_zh: |
 history_en: |
   Amethyst has symbolised royalty and sobriety since antiquity (Greek 'not drunk'). Uruguay deep-purple stones are most sought.
 images:
-  main: amethyst.png
+  main:
+    src: "amethyst.png"
+    alt:
+      zh: "多颗半透明紫色圆珠串在一起，近距离呈现其色泽。"
+      en: "A strand of translucent purple beads shown in close view."
   gallery: []

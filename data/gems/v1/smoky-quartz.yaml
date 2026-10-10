@@ -34,5 +34,9 @@ history_zh: |
 history_en: |
   Smoky quartz's colour comes from natural radiation; Scotland's Cairngorm was traditional, used in Victorian mourning jewelry.
 images:
-  main: smoky-quartz.png
+  main:
+    src: "smoky-quartz.png"
+    alt:
+      zh: "多串棕色、灰色与浅色抛光珠串交叠摆放。"
+      en: "Several strands of polished brown, gray, and pale beads overlap."
   gallery: []

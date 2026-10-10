@@ -21,7 +21,7 @@ gem: amethyst
     </dl>
     <a class="gem-detail__language" href="../zh/gems/amethyst.html" hreflang="zh-CN">中文: 紫晶 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/amethyst/amethyst.png" alt="Amethyst" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/amethyst/amethyst.png" alt="A strand of translucent purple beads shown in close view." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="amethyst" current-gem-label="Amethyst" />

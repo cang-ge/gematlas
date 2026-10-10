@@ -21,7 +21,7 @@ gem: sunstone
     </dl>
     <a class="gem-detail__language" href="../zh/gems/sunstone.html" hreflang="zh-CN">中文: 太阳石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/sunstone/sunstone.png" alt="Sunstone" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/sunstone/sunstone.png" alt="An orange-pink bead bracelet is looped around a hand." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="sunstone" current-gem-label="Sunstone" />
@@ -75,7 +75,7 @@ gem: sunstone
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/sunstone/sunstone-gallery-1.png" alt="Sunstone" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/sunstone/sunstone-gallery-1.png" alt="An orange oval polished stone is set in a teardrop metal pendant." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

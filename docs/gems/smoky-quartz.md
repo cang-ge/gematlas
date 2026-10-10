@@ -21,7 +21,7 @@ gem: smoky-quartz
     </dl>
     <a class="gem-detail__language" href="../zh/gems/smoky-quartz.html" hreflang="zh-CN">中文: 烟晶 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/smoky-quartz/smoky-quartz.png" alt="Smoky Quartz" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/smoky-quartz/smoky-quartz.png" alt="Several strands of polished brown, gray, and pale beads overlap." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="smoky-quartz" current-gem-label="Smoky Quartz" />

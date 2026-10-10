@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Sugilite was first found in quantity at Wessels (South Africa) in the 1970s; its royal purple is called the 'love stone'.
 images:
-  main: sugilite.jpg
-  gallery: [sugilite-gallery-1.png, sugilite-gallery-2.png, sugilite-gallery-3.png]
+  main:
+    src: "sugilite.jpg"
+    alt:
+      zh: "一串紫色圆珠手链盘放在棕色织物上。"
+      en: "A purple bead bracelet is arranged on brown fabric."
+  gallery:
+    -
+      src: "sugilite-gallery-1.png"
+      alt:
+        zh: "一颗粉紫色椭圆形宝石镶于银色戒指中。"
+        en: "A pink-purple oval stone is set in a silver-colored ring."
+    -
+      src: "sugilite-gallery-2.png"
+      alt:
+        zh: "手部佩戴一枚紫色圆形主石戒指。"
+        en: "A hand wears a ring with a round purple center stone."
+    -
+      src: "sugilite-gallery-3.png"
+      alt:
+        zh: "一颗紫色水滴形宝石镶于细长戒指托上。"
+        en: "A purple pear-shaped stone is set in an elongated ring mount."

@@ -21,7 +21,7 @@ gem: amazonite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/amazonite.html" hreflang="zh-CN">中文: 天河石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/amazonite/amazonite.jpg" alt="Amazonite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/amazonite/amazonite.jpg" alt="A round blue-green stone is set in a pendant against a gradient background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="amazonite" current-gem-label="Amazonite" />
@@ -75,9 +75,9 @@ gem: amazonite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/amazonite/amazonite-gallery-1.jpg" alt="Amazonite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/amazonite/amazonite-gallery-2.png" alt="Amazonite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/amazonite/amazonite-gallery-3.png" alt="Amazonite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/amazonite/amazonite-gallery-1.jpg" alt="A bracelet of blue-green round beads rests on green leaves." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/amazonite/amazonite-gallery-2.png" alt="Close-up of blue-green beads beside a carved pendant." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/amazonite/amazonite-gallery-3.png" alt="A pair of blue-green drop earrings edged with small accent stones." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

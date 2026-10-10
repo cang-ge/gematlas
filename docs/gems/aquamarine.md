@@ -21,7 +21,7 @@ gem: aquamarine
     </dl>
     <a class="gem-detail__language" href="../zh/gems/aquamarine.html" hreflang="zh-CN">中文: 海蓝宝 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/aquamarine/aquamarine.png" alt="Aquamarine" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/aquamarine/aquamarine.png" alt="Several strands of pale-blue beads are arranged together." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="aquamarine" current-gem-label="Aquamarine" />

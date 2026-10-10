@@ -32,5 +32,19 @@ history_zh: |
 history_en: |
   Dioptase's intense emerald-green crystals are stunning but soft; it is mostly a mineral specimen.
 images:
-  main: dioptase.jpg
-  gallery: [dioptase-gallery-1.jpg, dioptase-gallery-2.jpg]
+  main:
+    src: "dioptase.jpg"
+    alt:
+      zh: "多枚鲜绿色晶体嵌在浅色母岩上。"
+      en: "Bright green crystals are embedded in a pale host rock."
+  gallery:
+    -
+      src: "dioptase-gallery-1.jpg"
+      alt:
+        zh: "数枚绿色晶体簇生于白色基质上。"
+        en: "Several green crystals grow in clusters on a white matrix."
+    -
+      src: "dioptase-gallery-2.jpg"
+      alt:
+        zh: "一枚蓝绿色晶体置于浅灰色基质近处。"
+        en: "A blue-green crystal is shown against a light gray matrix."

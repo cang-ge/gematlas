@@ -21,7 +21,7 @@ gem: quartz-catseye
     </dl>
     <a class="gem-detail__language" href="../../gems/quartz-catseye.html" hreflang="en">English: Quartz Cat&#39;s-eye <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/quartz-catseye/quartz-catseye.jpg" alt="石英猫眼" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/quartz-catseye/quartz-catseye.jpg" alt="一颗金黄色椭圆形抛光 cabochon 表面呈现一道明亮光带。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="quartz-catseye" current-gem-label="石英猫眼" />
@@ -75,7 +75,7 @@ gem: quartz-catseye
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/quartz-catseye/quartz-catseye-gallery-1.png" alt="石英猫眼" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/quartz-catseye/quartz-catseye-gallery-1.png" alt="金黄色椭圆主石镶于一圈透明小石环绕的戒指中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

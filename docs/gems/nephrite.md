@@ -21,7 +21,7 @@ gem: nephrite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/nephrite.html" hreflang="zh-CN">中文: 软玉 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/nephrite/nephrite.jpg" alt="Nephrite (Hetian Jade)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/nephrite/nephrite.jpg" alt="A pale gray-green rectangular pendant hangs from a colored cord." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="nephrite" current-gem-label="Nephrite (Hetian Jade)" />
@@ -75,9 +75,9 @@ gem: nephrite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/nephrite/nephrite-gallery-1.jpg" alt="Nephrite (Hetian Jade)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/nephrite/nephrite-gallery-2.jpg" alt="Nephrite (Hetian Jade)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/nephrite/nephrite-gallery-3.jpg" alt="Nephrite (Hetian Jade)" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/nephrite/nephrite-gallery-1.jpg" alt="A dark circular carved stone ornament is shown against black." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/nephrite/nephrite-gallery-2.jpg" alt="Close view of green stone reveals a fine interwoven texture." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/nephrite/nephrite-gallery-3.jpg" alt="A pale-yellow rectangular pendant is carved with a floral motif." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

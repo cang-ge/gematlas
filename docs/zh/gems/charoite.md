@@ -21,7 +21,7 @@ gem: charoite
     </dl>
     <a class="gem-detail__language" href="../../gems/charoite.html" hreflang="en">English: Charoite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/charoite/charoite.png" alt="紫硅碱钙石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/charoite/charoite.png" alt="三块浅紫至深紫色的粗糙石块放在深色板面上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="charoite" current-gem-label="紫硅碱钙石" />

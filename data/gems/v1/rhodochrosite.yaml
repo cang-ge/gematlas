@@ -33,5 +33,24 @@ history_zh: |
 history_en: |
   Rhodochrosite 'Inca Rose' is Argentina's national stone, its banded pink echoing rose petals.
 images:
-  main: rhodochrosite.jpg
-  gallery: [rhodochrosite-gallery-1.png, rhodochrosite-gallery-2.jpg, rhodochrosite-gallery-3.jpg]
+  main:
+    src: "rhodochrosite.jpg"
+    alt:
+      zh: "粉红色晶体簇生在深灰色母岩上。"
+      en: "Pink crystals cluster on a dark gray host rock."
+  gallery:
+    -
+      src: "rhodochrosite-gallery-1.png"
+      alt:
+        zh: "一簇亮粉色片状晶体向外放射。"
+        en: "A cluster of vivid pink bladed crystals radiates outward."
+    -
+      src: "rhodochrosite-gallery-2.jpg"
+      alt:
+        zh: "红橙色半透明晶体的局部近景。"
+        en: "Close view of a reddish-orange translucent crystal."
+    -
+      src: "rhodochrosite-gallery-3.jpg"
+      alt:
+        zh: "一块浅粉红色粗晶体呈现不规则表面。"
+        en: "A pale pink rough crystal has an irregular surface."

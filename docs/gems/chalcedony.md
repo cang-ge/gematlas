@@ -21,7 +21,7 @@ gem: chalcedony
     </dl>
     <a class="gem-detail__language" href="../zh/gems/chalcedony.html" hreflang="zh-CN">中文: 玉髓 / 玛瑙 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/chalcedony/chalcedony.png" alt="Chalcedony / Agate" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/chalcedony/chalcedony.png" alt="A polished red-orange oval cabochon is held between fingers." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="chalcedony" current-gem-label="Chalcedony / Agate" />
@@ -75,9 +75,9 @@ gem: chalcedony
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/chalcedony/chalcedony-gallery-1.png" alt="Chalcedony / Agate" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/chalcedony/chalcedony-gallery-2.png" alt="Chalcedony / Agate" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/chalcedony/chalcedony-gallery-3.png" alt="Chalcedony / Agate" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/chalcedony/chalcedony-gallery-1.png" alt="A clear teardrop pendant contains a dark branch-like pattern." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/chalcedony/chalcedony-gallery-2.png" alt="Two milky translucent bangles are arranged side by side." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/chalcedony/chalcedony-gallery-3.png" alt="A long pale pendant has a raised carved motif." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: ruby
     </dl>
     <a class="gem-detail__language" href="../../gems/ruby.html" hreflang="en">English: Ruby <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/ruby/ruby.png" alt="红宝石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/ruby/ruby.png" alt="一颗深红色椭圆形刻面宝石镶于白色小石环绕的戒指中。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="ruby" current-gem-label="红宝石" />
@@ -75,8 +75,8 @@ gem: ruby
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/ruby/ruby-gallery-1.png" alt="红宝石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/ruby/ruby-gallery-2.png" alt="红宝石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/ruby/ruby-gallery-1.png" alt="一枚红色椭圆主石戒指置于深色背景上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/ruby/ruby-gallery-2.png" alt="一枚粉红红色长方形主石镶于金色戒指上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

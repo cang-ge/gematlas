@@ -31,5 +31,24 @@ history_zh: |
 history_en: |
   Demantoid is the green garnet king with dispersion exceeding diamond; beloved in Russian imperial jewelry.
 images:
-  main: garnet-demantoid.png
-  gallery: [garnet-demantoid-gallery-1.png, garnet-demantoid-gallery-2.png, garnet-demantoid-gallery-3.png]
+  main:
+    src: "garnet-demantoid.png"
+    alt:
+      zh: "一颗橙金色椭圆形刻面宝石在暖色光线下闪耀。"
+      en: "An oval orange-gold faceted gemstone catches warm light."
+  gallery:
+    -
+      src: "garnet-demantoid-gallery-1.png"
+      alt:
+        zh: "一颗深绿色椭圆形刻面宝石置于深色背景上。"
+        en: "A deep-green oval faceted gem rests on a dark background."
+    -
+      src: "garnet-demantoid-gallery-2.png"
+      alt:
+        zh: "一颗明亮绿色圆形刻面宝石由镊子夹持。"
+        en: "A vivid green round faceted gem is held in tweezers."
+    -
+      src: "garnet-demantoid-gallery-3.png"
+      alt:
+        zh: "一颗浅绿色圆形刻面宝石置于黑色背景上。"
+        en: "A pale-green round faceted gem is shown against black."

@@ -21,7 +21,7 @@ gem: smoky-quartz
     </dl>
     <a class="gem-detail__language" href="../../gems/smoky-quartz.html" hreflang="en">English: Smoky Quartz <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/smoky-quartz/smoky-quartz.png" alt="烟晶" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/smoky-quartz/smoky-quartz.png" alt="多串棕色、灰色与浅色抛光珠串交叠摆放。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="smoky-quartz" current-gem-label="烟晶" />

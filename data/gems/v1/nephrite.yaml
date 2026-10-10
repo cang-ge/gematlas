@@ -35,5 +35,24 @@ history_zh: |
 history_en: |
   Nephrite anchors 8,000 years of Chinese jade culture; Hetian white jade was the imperial standard ('virtue like jade').
 images:
-  main: nephrite.jpg
-  gallery: [nephrite-gallery-1.jpg, nephrite-gallery-2.jpg, nephrite-gallery-3.jpg]
+  main:
+    src: "nephrite.jpg"
+    alt:
+      zh: "一枚浅灰绿色长方形吊坠垂挂在彩色编绳上。"
+      en: "A pale gray-green rectangular pendant hangs from a colored cord."
+  gallery:
+    -
+      src: "nephrite-gallery-1.jpg"
+      alt:
+        zh: "一件圆环形深色玉石雕件置于黑色背景上。"
+        en: "A dark circular carved stone ornament is shown against black."
+    -
+      src: "nephrite-gallery-2.jpg"
+      alt:
+        zh: "绿色石材的近景呈现细密交织的纹理。"
+        en: "Close view of green stone reveals a fine interwoven texture."
+    -
+      src: "nephrite-gallery-3.jpg"
+      alt:
+        zh: "一枚浅黄色长方形吊坠雕有花叶纹饰。"
+        en: "A pale-yellow rectangular pendant is carved with a floral motif."

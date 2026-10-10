@@ -21,7 +21,7 @@ gem: iolite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/iolite.html" hreflang="zh-CN">中文: 堇青石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/iolite/iolite.jpg" alt="Iolite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/iolite/iolite.jpg" alt="Two oval faceted gems sit side by side in deep blue-violet and gray-violet." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="iolite" current-gem-label="Iolite" />
@@ -75,9 +75,9 @@ gem: iolite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/iolite/iolite-gallery-1.jpg" alt="Iolite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/iolite/iolite-gallery-2.jpg" alt="Iolite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/iolite/iolite-gallery-3.jpg" alt="Iolite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/iolite/iolite-gallery-1.jpg" alt="An irregular dark blue-gray rough crystal rests on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/iolite/iolite-gallery-2.jpg" alt="Several blue-violet oval and pear-shaped faceted gems are scattered." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/iolite/iolite-gallery-3.jpg" alt="A pale-blue translucent rough crystal stands against a green background." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

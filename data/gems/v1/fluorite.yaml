@@ -40,5 +40,24 @@ history_zh: |
 history_en: |
   Fluorite gave its name to fluorescence itself; its colour range rivals any mineral.
 images:
-  main: fluorite.png
-  gallery: [fluorite-gallery-1.png, fluorite-gallery-2.png, fluorite-gallery-3.png]
+  main:
+    src: "fluorite.png"
+    alt:
+      zh: "一簇蓝紫色层状晶体呈扇形展开。"
+      en: "A cluster of blue-purple layered crystals fans outward."
+  gallery:
+    -
+      src: "fluorite-gallery-1.png"
+      alt:
+        zh: "蓝色晶体带有橙黄色区域，生长在深色基质上。"
+        en: "A blue crystal with an orange-yellow area grows on a dark matrix."
+    -
+      src: "fluorite-gallery-2.png"
+      alt:
+        zh: "半透明蓝绿色晶体呈阶梯状方块形态。"
+        en: "A translucent blue-green crystal forms stepped cubic faces."
+    -
+      src: "fluorite-gallery-3.png"
+      alt:
+        zh: "一簇浅粉色半透明晶体呈层片状堆叠。"
+        en: "A cluster of pale-pink translucent crystals forms layered plates."

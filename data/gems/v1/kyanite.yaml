@@ -38,5 +38,14 @@ history_zh: |
 history_en: |
   Kyanite means 'blue' in Greek; its direction-dependent hardness is unique among gems.
 images:
-  main: kyanite.jpg
-  gallery: [kyanite-gallery-1.jpg]
+  main:
+    src: "kyanite.jpg"
+    alt:
+      zh: "多颗蓝绿色长方形小宝石散放在浅色背景上。"
+      en: "Small blue-green rectangular stones are scattered on a pale background."
+  gallery:
+    -
+      src: "kyanite-gallery-1.jpg"
+      alt:
+        zh: "一枚细长的亮蓝色晶体横置于棕色木质表面。"
+        en: "A slender bright-blue crystal lies on a brown wooden surface."

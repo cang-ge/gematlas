@@ -21,7 +21,7 @@ gem: spinel
     </dl>
     <a class="gem-detail__language" href="../zh/gems/spinel.html" hreflang="zh-CN">中文: 尖晶石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/spinel/spinel.jpg" alt="Spinel" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/spinel/spinel.jpg" alt="A deep-red octahedral crystal stands on a pale matrix." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="spinel" current-gem-label="Spinel" />
@@ -75,9 +75,9 @@ gem: spinel
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/spinel/spinel-gallery-1.jpg" alt="Spinel" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/spinel/spinel-gallery-2.jpg" alt="Spinel" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/spinel/spinel-gallery-3.jpg" alt="Spinel" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/spinel/spinel-gallery-1.jpg" alt="An ornate cross-shaped brooch is set with many colored stones." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/spinel/spinel-gallery-2.jpg" alt="A pink-violet round faceted gem shows strong reflections across its table." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/spinel/spinel-gallery-3.jpg" alt="A rectangular purple center stone sits in a gold-colored ring." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

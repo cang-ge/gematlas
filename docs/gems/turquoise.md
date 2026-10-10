@@ -21,7 +21,7 @@ gem: turquoise
     </dl>
     <a class="gem-detail__language" href="../zh/gems/turquoise.html" hreflang="zh-CN">中文: 绿松石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/turquoise/turquoise.jpg" alt="Turquoise" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/turquoise/turquoise.jpg" alt="Two blue-green relief-carved ornaments are displayed side by side." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="turquoise" current-gem-label="Turquoise" />
@@ -75,9 +75,9 @@ gem: turquoise
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/turquoise/turquoise-gallery-1.png" alt="Turquoise" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/turquoise/turquoise-gallery-2.png" alt="Turquoise" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/turquoise/turquoise-gallery-3.png" alt="Turquoise" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/turquoise/turquoise-gallery-1.png" alt="Two blue-green round relief carvings are arranged together." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/turquoise/turquoise-gallery-2.png" alt="A blue-green bead strand hangs with a round pendant at its end." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/turquoise/turquoise-gallery-3.png" alt="A bracelet of blue-green round beads circles a dark stone." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

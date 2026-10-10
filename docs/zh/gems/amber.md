@@ -21,7 +21,7 @@ gem: amber
     </dl>
     <a class="gem-detail__language" href="../../gems/amber.html" hreflang="en">English: Amber <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/amber/amber.jpg" alt="琥珀" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/amber/amber.jpg" alt="橙黄色半透明椭圆形抛光琥珀，表面可见细小纹理。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="amber" current-gem-label="琥珀" />
@@ -75,9 +75,9 @@ gem: amber
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/amber/amber-gallery-1.jpg" alt="琥珀" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/amber/amber-gallery-2.jpg" alt="琥珀" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/amber/amber-gallery-3.jpg" alt="琥珀" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/amber/amber-gallery-1.jpg" alt="展示柜中陈列多件琥珀色珠宝。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/amber/amber-gallery-2.jpg" alt="一块橙红色半透明的不规则原石。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/amber/amber-gallery-3.jpg" alt="一块深褐色、不规则且表面起伏的原石。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

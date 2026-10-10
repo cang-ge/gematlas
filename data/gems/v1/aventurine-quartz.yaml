@@ -33,5 +33,14 @@ history_zh: |
 history_en: |
   Aventurine's sparkle comes from mica/hematite inclusions; the name stems from Italian 'per avventura' (by chance).
 images:
-  main: aventurine-quartz.png
-  gallery: [aventurine-quartz-gallery-1.png]
+  main:
+    src: "aventurine-quartz.png"
+    alt:
+      zh: "一只浅绿色抛光宽手镯置于黑色背景上。"
+      en: "A polished pale-green bangle is shown against a black background."
+  gallery:
+    -
+      src: "aventurine-quartz-gallery-1.png"
+      alt:
+        zh: "一串绿色圆珠围绕着一块棕灰色石头摆放。"
+        en: "A strand of green beads circles a brown-gray stone."

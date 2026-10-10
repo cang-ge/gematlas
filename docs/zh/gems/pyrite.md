@@ -21,7 +21,7 @@ gem: pyrite
     </dl>
     <a class="gem-detail__language" href="../../gems/pyrite.html" hreflang="en">English: Pyrite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/pyrite/pyrite.png" alt="黄铁矿" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/pyrite/pyrite.png" alt="金黄至黄铜色晶体密集簇生，反射出金属光泽。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="pyrite" current-gem-label="黄铁矿" />

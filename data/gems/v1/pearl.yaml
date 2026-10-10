@@ -39,5 +39,19 @@ history_zh: |
 history_en: |
   Pearl is the only gem produced by a living creature, symbolising purity for millennia. Persian Gulf naturals and Kokichi Mikimoto's cultured pearls built the modern industry.
 images:
-  main: pearl.jpg
-  gallery: [pearl-gallery-1.jpg, pearl-gallery-2.jpg]
+  main:
+    src: "pearl.jpg"
+    alt:
+      zh: "三颗白色圆珠并列，表面呈现柔和的彩色光泽。"
+      en: "Three white round pearls show a soft iridescent sheen."
+  gallery:
+    -
+      src: "pearl-gallery-1.jpg"
+      alt:
+        zh: "一枚细长金属别针顶端装饰着浅色珠石。"
+        en: "A slender metal pin is topped with pale pearl-like ornaments."
+    -
+      src: "pearl-gallery-2.jpg"
+      alt:
+        zh: "一幅黑白女性肖像中，人物佩戴珠串项链。"
+        en: "A black-and-white portrait shows a woman wearing a strand necklace."

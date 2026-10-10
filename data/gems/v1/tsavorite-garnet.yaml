@@ -30,5 +30,24 @@ history_zh: |
 history_en: |
   Discovered in Kenya in 1967 by Campbell Bridges; named by Tiffany for Tsavo National Park. Green rivaling emerald with better durability.
 images:
-  main: tsavorite-garnet.png
-  gallery: [tsavorite-garnet-gallery-1.png, tsavorite-garnet-gallery-2.png, tsavorite-garnet-gallery-3.png]
+  main:
+    src: "tsavorite-garnet.png"
+    alt:
+      zh: "一颗鲜绿色椭圆形刻面宝石置于浅色背景上。"
+      en: "A vivid green oval faceted gemstone rests on a pale background."
+  gallery:
+    -
+      src: "tsavorite-garnet-gallery-1.png"
+      alt:
+        zh: "一枚绿色椭圆主石镶于钻石风格戒指中并置于首饰盒内。"
+        en: "A green oval center stone is set in a diamond-style ring inside a jewelry box."
+    -
+      src: "tsavorite-garnet-gallery-2.png"
+      alt:
+        zh: "手指佩戴一枚绿色椭圆主石戒指。"
+        en: "A finger wears a ring with a green oval center stone."
+    -
+      src: "tsavorite-garnet-gallery-3.png"
+      alt:
+        zh: "一对绿色花朵造型耳饰由手托举展示。"
+        en: "A pair of green floral earrings is held up for display."

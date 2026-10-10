@@ -33,5 +33,19 @@ history_zh: |
 history_en: |
   Labradorite's iridescence (labradorescence) stems from lamellar twinning; the Finnish variety is 'spectrolite'.
 images:
-  main: labradorite.png
-  gallery: [labradorite-gallery-1.png, labradorite-gallery-2.png]
+  main:
+    src: "labradorite.png"
+    alt:
+      zh: "一块抛光椭圆石在深色底座上显出蓝色光带。"
+      en: "A polished oval stone on a dark setting shows a blue flash."
+  gallery:
+    -
+      src: "labradorite-gallery-1.png"
+      alt:
+        zh: "一串圆珠手链在手掌上呈现蓝绿色反光。"
+        en: "A bead bracelet on a hand shows blue-green reflections."
+    -
+      src: "labradorite-gallery-2.png"
+      alt:
+        zh: "手持椭圆形抛光石，表面呈现明显蓝色光带。"
+        en: "A hand holds a polished oval stone with a strong blue flash."

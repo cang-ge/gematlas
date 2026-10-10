@@ -21,7 +21,7 @@ gem: fluorite
     </dl>
     <a class="gem-detail__language" href="../../gems/fluorite.html" hreflang="en">English: Fluorite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/fluorite/fluorite.png" alt="萤石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/fluorite/fluorite.png" alt="一簇蓝紫色层状晶体呈扇形展开。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="fluorite" current-gem-label="萤石" />
@@ -75,9 +75,9 @@ gem: fluorite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/fluorite/fluorite-gallery-1.png" alt="萤石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/fluorite/fluorite-gallery-2.png" alt="萤石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/fluorite/fluorite-gallery-3.png" alt="萤石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/fluorite/fluorite-gallery-1.png" alt="蓝色晶体带有橙黄色区域，生长在深色基质上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/fluorite/fluorite-gallery-2.png" alt="半透明蓝绿色晶体呈阶梯状方块形态。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/fluorite/fluorite-gallery-3.png" alt="一簇浅粉色半透明晶体呈层片状堆叠。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -31,5 +31,9 @@ history_zh: |
 history_en: |
   Pyrite 'fool's gold' mimics gold. The Inca made mirrors from it; Aztecs adorned themselves with it.
 images:
-  main: pyrite.png
+  main:
+    src: "pyrite.png"
+    alt:
+      zh: "金黄至黄铜色晶体密集簇生，反射出金属光泽。"
+      en: "Golden brass-colored crystals cluster densely with a metallic sheen."
   gallery: []

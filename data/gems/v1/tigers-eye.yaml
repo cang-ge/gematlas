@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Tiger's-eye is silicified crocidolite; hawk's-eye and bull's-eye are variants. Roman soldiers wore it as a talisman.
 images:
-  main: tigers-eye.jpg
-  gallery: [tigers-eye-gallery-1.jpg, tigers-eye-gallery-2.jpg, tigers-eye-gallery-3.jpg]
+  main:
+    src: "tigers-eye.jpg"
+    alt:
+      zh: "三块棕金色抛光 cabochon 并列摆放。"
+      en: "Three polished brown-gold cabochons are arranged side by side."
+  gallery:
+    -
+      src: "tigers-eye-gallery-1.jpg"
+      alt:
+        zh: "三块棕金色抛光石在浅色背景上展示。"
+        en: "Three polished brown-gold stones are displayed on a pale background."
+    -
+      src: "tigers-eye-gallery-2.jpg"
+      alt:
+        zh: "一块带有明亮金棕色光带的抛光石嵌在浅色母岩上。"
+        en: "A polished stone with a bright golden-brown band rests in pale matrix."
+    -
+      src: "tigers-eye-gallery-3.jpg"
+      alt:
+        zh: "一块金褐色粗石呈现平行的纤维状纹理。"
+        en: "A golden-brown rough stone shows parallel fibrous bands."

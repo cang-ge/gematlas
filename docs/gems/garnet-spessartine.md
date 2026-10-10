@@ -21,7 +21,7 @@ gem: garnet-spessartine
     </dl>
     <a class="gem-detail__language" href="../zh/gems/garnet-spessartine.html" hreflang="zh-CN">中文: 锰铝榴石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-spessartine/garnet-spessartine.jpg" alt="Spessartine (Garnet)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-spessartine/garnet-spessartine.jpg" alt="Orange crystals cover the surface of a pale gray matrix." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="garnet-spessartine" current-gem-label="Spessartine (Garnet)" />
@@ -75,8 +75,8 @@ gem: garnet-spessartine
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/garnet-spessartine/garnet-spessartine-gallery-1.jpg" alt="Spessartine (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/garnet-spessartine/garnet-spessartine-gallery-2.jpg" alt="Spessartine (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/garnet-spessartine/garnet-spessartine-gallery-1.jpg" alt="A small brown gem is shown beside a “1 ct” size reference." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/garnet-spessartine/garnet-spessartine-gallery-2.jpg" alt="Several brown-orange prismatic crystals project from a rocky matrix." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

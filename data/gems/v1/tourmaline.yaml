@@ -36,5 +36,9 @@ history_zh: |
 history_en: |
   Tourmaline shows the widest colour range of any gem; watermelon bicolour is prized. Sinhalese for 'mixed coloured stone'.
 images:
-  main: tourmaline.jpg
+  main:
+    src: "tourmaline.jpg"
+    alt:
+      zh: "多颗不同颜色的长方形刻面宝石散放在浅色背景上。"
+      en: "Rectangular faceted gems in several colors are scattered on a pale background."
   gallery: []

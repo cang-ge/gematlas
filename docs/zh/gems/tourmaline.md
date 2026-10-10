@@ -21,7 +21,7 @@ gem: tourmaline
     </dl>
     <a class="gem-detail__language" href="../../gems/tourmaline.html" hreflang="en">English: Tourmaline <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/tourmaline/tourmaline.jpg" alt="碧玺" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/tourmaline/tourmaline.jpg" alt="多颗不同颜色的长方形刻面宝石散放在浅色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="tourmaline" current-gem-label="碧玺" />

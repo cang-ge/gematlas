@@ -21,7 +21,7 @@ gem: turquoise
     </dl>
     <a class="gem-detail__language" href="../../gems/turquoise.html" hreflang="en">English: Turquoise <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/turquoise/turquoise.jpg" alt="绿松石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/turquoise/turquoise.jpg" alt="两件蓝绿色浮雕雕刻饰件并排放置。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="turquoise" current-gem-label="绿松石" />
@@ -75,9 +75,9 @@ gem: turquoise
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/turquoise/turquoise-gallery-1.png" alt="绿松石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/turquoise/turquoise-gallery-2.png" alt="绿松石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/turquoise/turquoise-gallery-3.png" alt="绿松石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/turquoise/turquoise-gallery-1.png" alt="两件蓝绿色圆形浮雕雕件并列摆放。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/turquoise/turquoise-gallery-2.png" alt="一串蓝绿色珠链垂挂，末端带有圆形吊饰。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/turquoise/turquoise-gallery-3.png" alt="一串蓝绿色圆珠手链环绕深色石块摆放。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

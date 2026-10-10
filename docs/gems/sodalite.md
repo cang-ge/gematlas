@@ -21,7 +21,7 @@ gem: sodalite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/sodalite.html" hreflang="zh-CN">中文: 方钠石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/sodalite/sodalite.jpg" alt="Sodalite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/sodalite/sodalite.jpg" alt="A rough deep-blue stone with pale veining rests on a white background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="sodalite" current-gem-label="Sodalite" />
@@ -75,9 +75,9 @@ gem: sodalite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/sodalite/sodalite-gallery-1.jpg" alt="Sodalite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/sodalite/sodalite-gallery-2.jpg" alt="Sodalite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/sodalite/sodalite-gallery-3.jpg" alt="Sodalite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/sodalite/sodalite-gallery-1.jpg" alt="A polished blue-and-white sphere rests on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/sodalite/sodalite-gallery-2.jpg" alt="Several deep-blue fragments show white veining and irregular broken faces." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/sodalite/sodalite-gallery-3.jpg" alt="Several blue-gray rough stones are scattered on a pale background." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

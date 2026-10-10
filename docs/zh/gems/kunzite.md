@@ -21,7 +21,7 @@ gem: kunzite
     </dl>
     <a class="gem-detail__language" href="../../gems/kunzite.html" hreflang="en">English: Kunzite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/kunzite/kunzite.jpg" alt="紫锂辉石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/kunzite/kunzite.jpg" alt="一颗紫粉色长方形刻面宝石放在展示托座上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="kunzite" current-gem-label="紫锂辉石" />
@@ -75,9 +75,9 @@ gem: kunzite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/kunzite/kunzite-gallery-1.jpg" alt="紫锂辉石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/kunzite/kunzite-gallery-2.jpg" alt="紫锂辉石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/kunzite/kunzite-gallery-3.jpg" alt="紫锂辉石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/kunzite/kunzite-gallery-1.jpg" alt="一块浅粉紫色粗晶体呈片状断面。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/kunzite/kunzite-gallery-2.jpg" alt="紫外光下的粗晶体发出紫色荧光。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/kunzite/kunzite-gallery-3.jpg" alt="一块细长的浅紫粉色晶体横置展示。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

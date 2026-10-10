@@ -21,7 +21,7 @@ gem: tanzanite
     </dl>
     <a class="gem-detail__language" href="../../gems/tanzanite.html" hreflang="en">English: Tanzanite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/tanzanite/tanzanite.jpg" alt="坦桑石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/tanzanite/tanzanite.jpg" alt="一枚蓝紫色心形主石镶于银色项链吊坠中。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="tanzanite" current-gem-label="坦桑石" />
@@ -75,8 +75,8 @@ gem: tanzanite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/tanzanite/tanzanite-gallery-1.png" alt="坦桑石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/tanzanite/tanzanite-gallery-2.png" alt="坦桑石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/tanzanite/tanzanite-gallery-1.png" alt="一枚大型椭圆蓝紫色宝石镶于钻石风格戒指中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/tanzanite/tanzanite-gallery-2.png" alt="蓝紫色水滴形宝石吊坠悬于深红色织物背景前。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

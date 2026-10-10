@@ -308,9 +308,17 @@ export const SharedSchema = z.object({
 
 /** The full Gem YAML shape. */
 /** Gem image references. Paths relative to docs/public/images/gems/{id}/ */
+export const GemImage = z.object({
+  src: z.string().min(1),
+  alt: z.object({
+    zh: z.string().trim().min(1),
+    en: z.string().trim().min(1),
+  }),
+})
+
 export const GemImages = z.object({
-  main: z.string().optional(),
-  gallery: z.array(z.string()).optional(),
+  main: GemImage.optional(),
+  gallery: z.array(GemImage).optional(),
 }).optional()
 
 export const GemSchema = z.object({

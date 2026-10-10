@@ -21,7 +21,7 @@ gem: morganite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/morganite.html" hreflang="zh-CN">中文: 摩根石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/morganite/morganite.png" alt="Morganite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/morganite/morganite.png" alt="Pink crystals cluster on a white host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="morganite" current-gem-label="Morganite" />
@@ -75,9 +75,9 @@ gem: morganite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/morganite/morganite-gallery-1.jpg" alt="Morganite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/morganite/morganite-gallery-2.jpg" alt="Morganite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/morganite/morganite-gallery-3.jpg" alt="Morganite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/morganite/morganite-gallery-1.jpg" alt="Several pale-pink faceted gems are scattered on a light surface." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/morganite/morganite-gallery-2.jpg" alt="A group of pale-pink transparent faceted stones is arranged together." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/morganite/morganite-gallery-3.jpg" alt="A broad cluster of pale-pink crystals spreads across the frame." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

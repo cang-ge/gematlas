@@ -21,7 +21,7 @@ gem: emerald
     </dl>
     <a class="gem-detail__language" href="../../gems/emerald.html" hreflang="en">English: Emerald <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/emerald/emerald.png" alt="祖母绿" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/emerald/emerald.png" alt="一枚绿色长方形刻面主石镶于金色戒指中央。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="emerald" current-gem-label="祖母绿" />
@@ -75,8 +75,8 @@ gem: emerald
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/emerald/emerald-gallery-1.png" alt="祖母绿" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/emerald/emerald-gallery-2.png" alt="祖母绿" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/emerald/emerald-gallery-1.png" alt="一对绿色水滴形耳坠，周围镶有透明小石。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/emerald/emerald-gallery-2.png" alt="一条由多颗绿色宝石组成的项链平铺在黑色背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

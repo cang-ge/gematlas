@@ -21,7 +21,7 @@ gem: topaz
     </dl>
     <a class="gem-detail__language" href="../zh/gems/topaz.html" hreflang="zh-CN">中文: 黄玉 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/topaz/topaz.png" alt="Topaz" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/topaz/topaz.png" alt="A yellow openwork pendant is carved with a raised animal and scrollwork." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="topaz" current-gem-label="Topaz" />
@@ -75,8 +75,8 @@ gem: topaz
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/topaz/topaz-gallery-1.png" alt="Topaz" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/topaz/topaz-gallery-2.png" alt="Topaz" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/topaz/topaz-gallery-1.png" alt="A pale-green elongated pendant is carved with a raised figure." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/topaz/topaz-gallery-2.png" alt="A pale-green rectangular pendant is carved with a bird motif." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

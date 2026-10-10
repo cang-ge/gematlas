@@ -21,7 +21,7 @@ gem: zircon
     </dl>
     <a class="gem-detail__language" href="../../gems/zircon.html" hreflang="en">English: Zircon <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/zircon/zircon.jpg" alt="锆石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/zircon/zircon.jpg" alt="一枚深红褐色晶体嵌在浅色母岩上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="zircon" current-gem-label="锆石" />
@@ -75,9 +75,9 @@ gem: zircon
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/zircon/zircon-gallery-1.jpg" alt="锆石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/zircon/zircon-gallery-2.jpg" alt="锆石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/zircon/zircon-gallery-3.jpg" alt="锆石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/zircon/zircon-gallery-1.jpg" alt="一枚透明圆形刻面主石镶于浅色戒指中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/zircon/zircon-gallery-2.jpg" alt="一枚红褐色晶体从浅黄色基质中突出。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/zircon/zircon-gallery-3.jpg" alt="一张黑底标注图展示棕色晶体与旁侧标本。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

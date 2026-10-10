@@ -21,7 +21,7 @@ gem: heliodor
     </dl>
     <a class="gem-detail__language" href="../zh/gems/heliodor.html" hreflang="zh-CN">中文: 金绿柱石（金绿玉） <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/heliodor/heliodor.jpg" alt="Heliodor (golden beryl)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/heliodor/heliodor.jpg" alt="Two yellow gemstone specimens sit in labeled display cases." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="heliodor" current-gem-label="Heliodor (golden beryl)" />
@@ -75,9 +75,9 @@ gem: heliodor
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/heliodor/heliodor-gallery-1.png" alt="Heliodor (golden beryl)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/heliodor/heliodor-gallery-2.png" alt="Heliodor (golden beryl)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/heliodor/heliodor-gallery-3.png" alt="Heliodor (golden beryl)" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/heliodor/heliodor-gallery-1.png" alt="A square yellow center stone is set in a vintage-style gold bracelet." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/heliodor/heliodor-gallery-2.png" alt="A bright yellow rectangular faceted gem rests on a light gray background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/heliodor/heliodor-gallery-3.png" alt="A square yellow faceted gem shows a dense geometric pattern." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

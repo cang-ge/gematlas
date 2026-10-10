@@ -39,5 +39,24 @@ history_zh: |
 history_en: |
   Coral has adorned religions and royals since antiquity; Rome prized it as lightning-proof. Japanese aka coral was treasured in Ming-Qing China.
 images:
-  main: coral.png
-  gallery: [coral-gallery-1.png, coral-gallery-2.png, coral-gallery-3.png]
+  main:
+    src: "coral.png"
+    alt:
+      zh: "一条红色珠石与银色装饰组合的项链。"
+      en: "A necklace combines red beads with silver-colored ornaments."
+  gallery:
+    -
+      src: "coral-gallery-1.png"
+      alt:
+        zh: "多层橙红色圆珠项链，中央饰件呈金色。"
+        en: "A multi-strand orange-red bead necklace has a gold-colored centerpiece."
+    -
+      src: "coral-gallery-2.png"
+      alt:
+        zh: "孔雀造型胸针以红色水滴形装饰展开尾羽。"
+        en: "A peacock-shaped brooch fans out red drop-shaped ornaments."
+    -
+      src: "coral-gallery-3.png"
+      alt:
+        zh: "室内展台上展示一株发光效果的橙红色珊瑚枝状摆件。"
+        en: "An orange-red branching coral display is illuminated on an indoor stand."

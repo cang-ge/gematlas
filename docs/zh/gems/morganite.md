@@ -21,7 +21,7 @@ gem: morganite
     </dl>
     <a class="gem-detail__language" href="../../gems/morganite.html" hreflang="en">English: Morganite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/morganite/morganite.png" alt="摩根石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/morganite/morganite.png" alt="粉色晶体簇生在白色母岩上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="morganite" current-gem-label="摩根石" />
@@ -75,9 +75,9 @@ gem: morganite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/morganite/morganite-gallery-1.jpg" alt="摩根石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/morganite/morganite-gallery-2.jpg" alt="摩根石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/morganite/morganite-gallery-3.jpg" alt="摩根石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/morganite/morganite-gallery-1.jpg" alt="多颗浅粉色刻面宝石散放在浅色桌面上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/morganite/morganite-gallery-2.jpg" alt="更多浅粉色透明刻面小宝石聚集摆放。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/morganite/morganite-gallery-3.jpg" alt="一大簇淡粉色晶体横向铺展。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

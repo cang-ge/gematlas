@@ -21,7 +21,7 @@ gem: serpentine
     </dl>
     <a class="gem-detail__language" href="../zh/gems/serpentine.html" hreflang="zh-CN">中文: 蛇纹石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/serpentine/serpentine.png" alt="Serpentine" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/serpentine/serpentine.png" alt="A green carved ornament depicts a figure with decorative forms." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="serpentine" current-gem-label="Serpentine" />
@@ -75,8 +75,8 @@ gem: serpentine
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/serpentine/serpentine-gallery-1.png" alt="Serpentine" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/serpentine/serpentine-gallery-2.png" alt="Serpentine" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/serpentine/serpentine-gallery-1.png" alt="Green carved ornaments are displayed beside a white animal-shaped sculpture." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/serpentine/serpentine-gallery-2.png" alt="A pale gray-green slab of rough stone stands inside a clear display case." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

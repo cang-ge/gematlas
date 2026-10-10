@@ -33,5 +33,14 @@ history_zh: |
 history_en: |
   Quartz cat's-eye's chatoyancy comes from parallel needles; cheaper than chrysoberyl but equally charming.
 images:
-  main: quartz-catseye.jpg
-  gallery: [quartz-catseye-gallery-1.png]
+  main:
+    src: "quartz-catseye.jpg"
+    alt:
+      zh: "一颗金黄色椭圆形抛光 cabochon 表面呈现一道明亮光带。"
+      en: "A golden-yellow oval polished cabochon shows a bright band of light."
+  gallery:
+    -
+      src: "quartz-catseye-gallery-1.png"
+      alt:
+        zh: "金黄色椭圆主石镶于一圈透明小石环绕的戒指中。"
+        en: "A golden oval center stone is surrounded by clear accent stones in a ring."

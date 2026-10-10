@@ -34,5 +34,24 @@ history_zh: |
 history_en: |
   Prehnite was named for Dutch colonist Hendrik von Prehn — the first mineral named after a person.
 images:
-  main: prehnite.jpg
-  gallery: [prehnite-gallery-1.png, prehnite-gallery-2.jpg, prehnite-gallery-3.jpg]
+  main:
+    src: "prehnite.jpg"
+    alt:
+      zh: "浅绿色半透明晶体覆盖在深色基质上。"
+      en: "Pale-green translucent crystals cover a dark matrix."
+  gallery:
+    -
+      src: "prehnite-gallery-1.png"
+      alt:
+        zh: "浅色雕塑状晶体置于室内展示环境中。"
+        en: "A pale sculptural crystal specimen is shown in an indoor display."
+    -
+      src: "prehnite-gallery-2.jpg"
+      alt:
+        zh: "浅绿色圆形切片中间可见深色小型矿物。"
+        en: "A pale-green round slice contains a small dark mineral near its center."
+    -
+      src: "prehnite-gallery-3.jpg"
+      alt:
+        zh: "一团浅绿色小球状晶体聚集在深色基底上。"
+        en: "A cluster of pale-green rounded crystals rests on a dark base."

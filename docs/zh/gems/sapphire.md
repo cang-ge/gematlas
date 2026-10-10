@@ -21,7 +21,7 @@ gem: sapphire
     </dl>
     <a class="gem-detail__language" href="../../gems/sapphire.html" hreflang="en">English: Sapphire <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/sapphire/sapphire.png" alt="蓝宝石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/sapphire/sapphire.png" alt="一颗深蓝色圆形刻面宝石由镊子夹持。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="sapphire" current-gem-label="蓝宝石" />
@@ -75,8 +75,8 @@ gem: sapphire
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/sapphire/sapphire-gallery-1.png" alt="蓝宝石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/sapphire/sapphire-gallery-2.png" alt="蓝宝石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/sapphire/sapphire-gallery-1.png" alt="一颗蓝色椭圆形主石镶于透明小石环绕的戒指中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/sapphire/sapphire-gallery-2.png" alt="一枚方形蓝色主石镶于带黄色与透明小石的戒指中。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

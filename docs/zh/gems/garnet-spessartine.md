@@ -21,7 +21,7 @@ gem: garnet-spessartine
     </dl>
     <a class="gem-detail__language" href="../../gems/garnet-spessartine.html" hreflang="en">English: Spessartine (Garnet) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/garnet-spessartine/garnet-spessartine.jpg" alt="锰铝榴石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/garnet-spessartine/garnet-spessartine.jpg" alt="多颗橙色晶体覆盖在浅灰色母岩表面。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="garnet-spessartine" current-gem-label="锰铝榴石" />
@@ -75,8 +75,8 @@ gem: garnet-spessartine
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/garnet-spessartine/garnet-spessartine-gallery-1.jpg" alt="锰铝榴石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/garnet-spessartine/garnet-spessartine-gallery-2.jpg" alt="锰铝榴石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/garnet-spessartine/garnet-spessartine-gallery-1.jpg" alt="一颗小型棕色宝石与“1 ct”标记并列作尺寸参照。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/garnet-spessartine/garnet-spessartine-gallery-2.jpg" alt="数枚棕橙色柱状晶体从岩石基质中突出。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: kunzite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/kunzite.html" hreflang="zh-CN">中文: 紫锂辉石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/kunzite/kunzite.jpg" alt="Kunzite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/kunzite/kunzite.jpg" alt="A rectangular pink-violet faceted gem sits on a display stand." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="kunzite" current-gem-label="Kunzite" />
@@ -75,9 +75,9 @@ gem: kunzite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/kunzite/kunzite-gallery-1.jpg" alt="Kunzite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/kunzite/kunzite-gallery-2.jpg" alt="Kunzite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/kunzite/kunzite-gallery-3.jpg" alt="Kunzite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/kunzite/kunzite-gallery-1.jpg" alt="A pale pink-violet rough crystal has broad planar faces." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/kunzite/kunzite-gallery-2.jpg" alt="A rough crystal fluoresces purple under ultraviolet light." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/kunzite/kunzite-gallery-3.jpg" alt="A long pale lilac-pink crystal is displayed horizontally." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

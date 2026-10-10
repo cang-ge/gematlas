@@ -21,7 +21,7 @@ gem: diamond
     </dl>
     <a class="gem-detail__language" href="../zh/gems/diamond.html" hreflang="zh-CN">中文: 钻石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/diamond/diamond.png" alt="Diamond" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/diamond/diamond.png" alt="Three rings set with clear faceted stones are displayed together." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="diamond" current-gem-label="Diamond" />
@@ -75,8 +75,8 @@ gem: diamond
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/diamond/diamond-gallery-1.png" alt="Diamond" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/diamond/diamond-gallery-2.png" alt="Diamond" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/diamond/diamond-gallery-1.png" alt="A solitaire ring with a round stone is shown against a warm background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/diamond/diamond-gallery-2.png" alt="Close-up of a ring with small stones surrounding its round center." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

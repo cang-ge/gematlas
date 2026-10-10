@@ -21,7 +21,7 @@ gem: rock-crystal
     </dl>
     <a class="gem-detail__language" href="../zh/gems/rock-crystal.html" hreflang="zh-CN">中文: 水晶 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/rock-crystal/rock-crystal.png" alt="Rock Crystal" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/rock-crystal/rock-crystal.png" alt="A clear faceted teardrop pendant hangs against a dark background." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="rock-crystal" current-gem-label="Rock Crystal" />
@@ -75,8 +75,8 @@ gem: rock-crystal
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/rock-crystal/rock-crystal-gallery-1.png" alt="Rock Crystal" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/rock-crystal/rock-crystal-gallery-2.png" alt="Rock Crystal" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/rock-crystal/rock-crystal-gallery-1.png" alt="Several clear pointed crystals cluster on a light-brown matrix." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/rock-crystal/rock-crystal-gallery-2.png" alt="A group of blue round faceted stones is arranged against black." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

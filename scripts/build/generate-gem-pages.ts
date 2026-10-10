@@ -9,6 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { GemSchema, CrystalSystemsFile } from './schema'
 import { renderReferences } from './render-references'
+import { escapeHtml as html } from './escape-html'
 
 const GEM_DIR = 'data/gems/v1'
 const OUT_EN   = 'docs/gems'
@@ -21,15 +22,6 @@ type ParsedGem = ReturnType<typeof GemSchema.parse>
 
 function valOrDash(x: unknown): string {
   return x == null || x === '' ? '—' : String(x)
-}
-
-function html(x: unknown): string {
-  return valOrDash(x)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;')
 }
 
 function bi(v: { zh?: string; en?: string }, locale: Locale): string {
@@ -202,7 +194,7 @@ function hero(gem: ParsedGem, locale: Locale, position: number): string {
   const otherName = locale === 'en' ? gem.names.zh : gem.names.en
   const imgRel = locale === 'en' ? `../images/gems/${gem.id}` : `../../images/gems/${gem.id}`
   const image = gem.images?.main
-    ? `<figure class="gem-detail__hero-media"><img src="${imgRel}/${html(gem.images.main)}" alt="${html(name)}" loading="eager" decoding="async"><figcaption><span>${locale === 'en' ? 'Primary view' : '主视图'}</span><span>${locale === 'en' ? 'Visual reference · not identification evidence' : '视觉参考 · 不等同于鉴定证据'}</span></figcaption></figure>`
+    ? `<figure class="gem-detail__hero-media"><img src="${imgRel}/${html(gem.images.main.src)}" alt="${html(gem.images.main.alt[locale])}" loading="eager" decoding="async"><figcaption><span>${locale === 'en' ? 'Primary view' : '主视图'}</span><span>${locale === 'en' ? 'Visual reference · not identification evidence' : '视觉参考 · 不等同于鉴定证据'}</span></figcaption></figure>`
     : `<div class="gem-detail__hero-media gem-detail__hero-media--empty"><span>${locale === 'en' ? 'Image pending' : '图片待补充'}</span></div>`
   const labels = locale === 'en'
     ? { atlas: 'GEM ATLAS', mineral: 'Mineral identity', formula: 'Formula', crystal: 'Crystal system', hardness: 'Mohs', sg: 'Specific gravity', ri: 'Refractive index', switcher: '中文' }
@@ -282,7 +274,10 @@ function pageBody(gem: ParsedGem, locale: Locale, allGems: ParsedGem[]): string 
       `## ${galleryTitle}`,
       '',
       `<div class="gem-detail__gallery" aria-label="${locale === 'en' ? 'Image evidence gallery' : '图像证据画廊'}">`,
-      ...gem.images.gallery.map((file, galleryIndex) => `<figure><img src="${imgRel}/${html(file)}" alt="${html(name)}" loading="lazy" decoding="async"><figcaption>${locale === 'en' ? 'Evidence' : '证据'} ${String(galleryIndex + 1).padStart(2, '0')}</figcaption></figure>`),
+      ...gem.images.gallery.map((image, galleryIndex) => {
+        const evidenceNumber = String(galleryIndex + 1).padStart(2, '0')
+        return `<figure><img src="${imgRel}/${html(image.src)}" alt="${html(image.alt[locale])}" loading="lazy" decoding="async"><figcaption>${locale === 'en' ? 'Evidence' : '证据'} ${evidenceNumber}</figcaption></figure>`
+      }),
       '</div>',
       '',
     )

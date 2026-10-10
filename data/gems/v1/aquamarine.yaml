@@ -33,5 +33,9 @@ history_zh: |
 history_en: |
   Beryl cousin of emerald. Brazil's Minas Gerais yields the finest aquamarine, long a sailor's talisman.
 images:
-  main: aquamarine.png
+  main:
+    src: "aquamarine.png"
+    alt:
+      zh: "多串浅蓝色圆珠首饰交叠摆放。"
+      en: "Several strands of pale-blue beads are arranged together."
   gallery: []

@@ -21,7 +21,7 @@ gem: citrine
     </dl>
     <a class="gem-detail__language" href="../../gems/citrine.html" hreflang="en">English: Citrine <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/citrine/citrine.jpg" alt="黄水晶" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/citrine/citrine.jpg" alt="一颗浅黄至烟褐色的长方形阶梯切割宝石。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="citrine" current-gem-label="黄水晶" />
@@ -75,9 +75,9 @@ gem: citrine
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/citrine/citrine-gallery-1.jpg" alt="黄水晶" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/citrine/citrine-gallery-2.jpg" alt="黄水晶" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/citrine/citrine-gallery-3.png" alt="黄水晶" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/citrine/citrine-gallery-1.jpg" alt="一颗圆形明亮式切割的金黄色宝石。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/citrine/citrine-gallery-2.jpg" alt="多颗不同颜色的圆形刻面小宝石散放在浅色背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/citrine/citrine-gallery-3.png" alt="一簇橙黄色晶体从浅色基质中生长出来。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

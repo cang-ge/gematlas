@@ -36,5 +36,24 @@ history_zh: |
 history_en: |
   Zircon is among Earth's oldest minerals (uranium dating). Heat-treated blue zircon was a Victorian favourite.
 images:
-  main: zircon.jpg
-  gallery: [zircon-gallery-1.jpg, zircon-gallery-2.jpg, zircon-gallery-3.jpg]
+  main:
+    src: "zircon.jpg"
+    alt:
+      zh: "一枚深红褐色晶体嵌在浅色母岩上。"
+      en: "A deep reddish-brown crystal is embedded in a pale host rock."
+  gallery:
+    -
+      src: "zircon-gallery-1.jpg"
+      alt:
+        zh: "一枚透明圆形刻面主石镶于浅色戒指中。"
+        en: "A clear round faceted center stone is set in a pale-colored ring."
+    -
+      src: "zircon-gallery-2.jpg"
+      alt:
+        zh: "一枚红褐色晶体从浅黄色基质中突出。"
+        en: "A reddish-brown crystal projects from a pale-yellow matrix."
+    -
+      src: "zircon-gallery-3.jpg"
+      alt:
+        zh: "一张黑底标注图展示棕色晶体与旁侧标本。"
+        en: "A black-background label image shows a brown crystal beside a specimen."

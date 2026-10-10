@@ -35,5 +35,19 @@ history_zh: |
 history_en: |
   Obsidian is volcanic glass; the Aztecs made blades and mirrors from it. Rainbow and silver sheen are prized variants.
 images:
-  main: obsidian.png
-  gallery: [obsidian-gallery-1.png, obsidian-gallery-2.png]
+  main:
+    src: "obsidian.png"
+    alt:
+      zh: "黑色圆珠手串与雕刻饰件摆在书法图案背景上。"
+      en: "A black bead bracelet and carved ornament rest on a calligraphy-patterned surface."
+  gallery:
+    -
+      src: "obsidian-gallery-1.png"
+      alt:
+        zh: "一件黑色椭圆形雕刻吊坠立在木质底座上。"
+        en: "A black oval carved pendant stands on a wooden base."
+    -
+      src: "obsidian-gallery-2.png"
+      alt:
+        zh: "一对黑色弯月形抛光饰件并列悬挂。"
+        en: "A pair of polished black crescent-shaped ornaments hang side by side."

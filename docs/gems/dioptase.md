@@ -21,7 +21,7 @@ gem: dioptase
     </dl>
     <a class="gem-detail__language" href="../zh/gems/dioptase.html" hreflang="zh-CN">中文: 透视石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/dioptase/dioptase.jpg" alt="Dioptase" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/dioptase/dioptase.jpg" alt="Bright green crystals are embedded in a pale host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="dioptase" current-gem-label="Dioptase" />
@@ -75,8 +75,8 @@ gem: dioptase
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/dioptase/dioptase-gallery-1.jpg" alt="Dioptase" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/dioptase/dioptase-gallery-2.jpg" alt="Dioptase" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/dioptase/dioptase-gallery-1.jpg" alt="Several green crystals grow in clusters on a white matrix." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/dioptase/dioptase-gallery-2.jpg" alt="A blue-green crystal is shown against a light gray matrix." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

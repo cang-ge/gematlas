@@ -39,5 +39,19 @@ history_zh: |
 history_en: |
   Ruby is the king of coloured gems; Mogok (Myanmar) 'pigeon-blood' stones set the benchmark. Revered in India as the 'lord of gems', it reached Europe along the Silk Road.
 images:
-  main: ruby.png
-  gallery: [ruby-gallery-1.png, ruby-gallery-2.png]
+  main:
+    src: "ruby.png"
+    alt:
+      zh: "一颗深红色椭圆形刻面宝石镶于白色小石环绕的戒指中。"
+      en: "A deep-red oval faceted gem is set in a ring bordered with clear stones."
+  gallery:
+    -
+      src: "ruby-gallery-1.png"
+      alt:
+        zh: "一枚红色椭圆主石戒指置于深色背景上。"
+        en: "A ring with a red oval center stone is shown against a dark background."
+    -
+      src: "ruby-gallery-2.png"
+      alt:
+        zh: "一枚粉红红色长方形主石镶于金色戒指上。"
+        en: "A pinkish-red rectangular center stone is set in a gold-colored ring."

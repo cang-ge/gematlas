@@ -21,7 +21,7 @@ gem: rhodonite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/rhodonite.html" hreflang="zh-CN">中文: 蔷薇辉石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/rhodonite/rhodonite.jpg" alt="Rhodonite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/rhodonite/rhodonite.jpg" alt="Vivid pink crystals are attached to a dark host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="rhodonite" current-gem-label="Rhodonite" />
@@ -75,9 +75,9 @@ gem: rhodonite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/rhodonite/rhodonite-gallery-1.jpg" alt="Rhodonite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/rhodonite/rhodonite-gallery-2.jpg" alt="Rhodonite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/rhodonite/rhodonite-gallery-3.jpg" alt="Rhodonite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/rhodonite/rhodonite-gallery-1.jpg" alt="Close view of a single elongated pink crystal." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/rhodonite/rhodonite-gallery-2.jpg" alt="A gray-brown rough stone has dark-red and green patches." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/rhodonite/rhodonite-gallery-3.jpg" alt="A larger gray-brown rock is displayed against a blue background." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

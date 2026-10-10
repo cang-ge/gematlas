@@ -21,7 +21,7 @@ gem: chrysoprase
     </dl>
     <a class="gem-detail__language" href="../zh/gems/chrysoprase.html" hreflang="zh-CN">中文: 绿玉髓 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/chrysoprase/chrysoprase.png" alt="Chrysoprase" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/chrysoprase/chrysoprase.png" alt="Several polished green oval cabochons are arranged in rows." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="chrysoprase" current-gem-label="Chrysoprase" />

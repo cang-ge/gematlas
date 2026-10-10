@@ -35,5 +35,19 @@ history_zh: |
 history_en: |
   Jadeite became China's 'king of jade' after the Ming dynasty; imperial green is most valued. Myanmar is the only commercial source.
 images:
-  main: jadeite.png
-  gallery: [jadeite-gallery-1.png, jadeite-gallery-2.png]
+  main:
+    src: "jadeite.png"
+    alt:
+      zh: "一枚绿色圆形浮雕饰件呈现立体人物图案。"
+      en: "A round green carved ornament features a raised figure."
+  gallery:
+    -
+      src: "jadeite-gallery-1.png"
+      alt:
+        zh: "数件绿色椭圆形首饰与配套耳饰摆在木质表面上。"
+        en: "Several green oval jewelry pieces and matching earrings rest on wood."
+    -
+      src: "jadeite-gallery-2.png"
+      alt:
+        zh: "一只半透明绿色圆环手镯置于黑色背景上。"
+        en: "A translucent green circular bangle is shown against a black background."

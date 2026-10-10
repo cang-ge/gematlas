@@ -21,7 +21,7 @@ gem: zircon
     </dl>
     <a class="gem-detail__language" href="../zh/gems/zircon.html" hreflang="zh-CN">中文: 锆石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/zircon/zircon.jpg" alt="Zircon" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/zircon/zircon.jpg" alt="A deep reddish-brown crystal is embedded in a pale host rock." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="zircon" current-gem-label="Zircon" />
@@ -75,9 +75,9 @@ gem: zircon
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/zircon/zircon-gallery-1.jpg" alt="Zircon" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/zircon/zircon-gallery-2.jpg" alt="Zircon" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/zircon/zircon-gallery-3.jpg" alt="Zircon" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/zircon/zircon-gallery-1.jpg" alt="A clear round faceted center stone is set in a pale-colored ring." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/zircon/zircon-gallery-2.jpg" alt="A reddish-brown crystal projects from a pale-yellow matrix." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/zircon/zircon-gallery-3.jpg" alt="A black-background label image shows a brown crystal beside a specimen." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

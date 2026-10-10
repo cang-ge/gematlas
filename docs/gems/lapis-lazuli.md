@@ -21,7 +21,7 @@ gem: lapis-lazuli
     </dl>
     <a class="gem-detail__language" href="../zh/gems/lapis-lazuli.html" hreflang="zh-CN">中文: 青金石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/lapis-lazuli/lapis-lazuli.jpg" alt="Lapis Lazuli" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/lapis-lazuli/lapis-lazuli.jpg" alt="A polished deep-blue stone ornament has pale and golden-brown markings." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="lapis-lazuli" current-gem-label="Lapis Lazuli" />

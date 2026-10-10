@@ -21,7 +21,7 @@ gem: diamond
     </dl>
     <a class="gem-detail__language" href="../../gems/diamond.html" hreflang="en">English: Diamond <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/diamond/diamond.png" alt="钻石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/diamond/diamond.png" alt="三枚镶嵌透明刻面宝石的戒指并列展示。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="diamond" current-gem-label="钻石" />
@@ -75,8 +75,8 @@ gem: diamond
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/diamond/diamond-gallery-1.png" alt="钻石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/diamond/diamond-gallery-2.png" alt="钻石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/diamond/diamond-gallery-1.png" alt="一枚单颗圆形宝石戒指置于暖色背景前。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/diamond/diamond-gallery-2.png" alt="圆形主石周围环绕一圈小颗粒的戒指特写。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

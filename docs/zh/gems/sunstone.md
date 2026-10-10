@@ -21,7 +21,7 @@ gem: sunstone
     </dl>
     <a class="gem-detail__language" href="../../gems/sunstone.html" hreflang="en">English: Sunstone <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/sunstone/sunstone.png" alt="太阳石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/sunstone/sunstone.png" alt="一串橙粉色圆珠手链绕在手掌上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="sunstone" current-gem-label="太阳石" />
@@ -75,7 +75,7 @@ gem: sunstone
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/sunstone/sunstone-gallery-1.png" alt="太阳石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/sunstone/sunstone-gallery-1.png" alt="一枚橙色椭圆形抛光石镶于水滴形金属吊坠中。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

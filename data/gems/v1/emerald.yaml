@@ -35,5 +35,19 @@ history_zh: |
 history_en: |
   Colombian Muzo greens with a blue cast are most prized; Spanish colonists mined them from the 1500s. Cleopatra's Egyptian mines are the oldest known source.
 images:
-  main: emerald.png
-  gallery: [emerald-gallery-1.png, emerald-gallery-2.png]
+  main:
+    src: "emerald.png"
+    alt:
+      zh: "一枚绿色长方形刻面主石镶于金色戒指中央。"
+      en: "A rectangular green faceted center stone sits in a gold-colored ring."
+  gallery:
+    -
+      src: "emerald-gallery-1.png"
+      alt:
+        zh: "一对绿色水滴形耳坠，周围镶有透明小石。"
+        en: "A pair of green drop earrings is bordered with clear accent stones."
+    -
+      src: "emerald-gallery-2.png"
+      alt:
+        zh: "一条由多颗绿色宝石组成的项链平铺在黑色背景上。"
+        en: "A necklace of green stones is laid out against a black background."

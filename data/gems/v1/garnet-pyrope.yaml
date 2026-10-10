@@ -33,5 +33,9 @@ history_zh: |
 history_en: |
   Pyrope's deep red nears black; Bohemia mined it since antiquity and it appears in ancient European tombs.
 images:
-  main: garnet-pyrope.png
+  main:
+    src: "garnet-pyrope.png"
+    alt:
+      zh: "两排粉红至紫红色圆形刻面宝石并列摆放。"
+      en: "Two rows of round faceted gems range from pink to purplish red."
   gallery: []

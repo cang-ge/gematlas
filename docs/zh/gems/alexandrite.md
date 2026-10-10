@@ -21,7 +21,7 @@ gem: alexandrite
     </dl>
     <a class="gem-detail__language" href="../../gems/alexandrite.html" hreflang="en">English: Alexandrite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/alexandrite/alexandrite.jpg" alt="亚历山大石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/alexandrite/alexandrite.jpg" alt="紫色晶体在紫外光下发出鲜艳荧光。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="alexandrite" current-gem-label="亚历山大石" />
@@ -75,9 +75,9 @@ gem: alexandrite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-1.jpg" alt="亚历山大石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-2.jpg" alt="亚历山大石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-3.jpg" alt="亚历山大石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-1.jpg" alt="两颗枕形刻面宝石并列，分别呈青绿色和紫红色。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-2.jpg" alt="两块颜色深浅不同的粗晶体置于浅灰背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/alexandrite/alexandrite-gallery-3.jpg" alt="一块半透明黄褐色粗晶体的近景。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

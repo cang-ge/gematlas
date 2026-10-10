@@ -21,7 +21,7 @@ gem: pearl
     </dl>
     <a class="gem-detail__language" href="../zh/gems/pearl.html" hreflang="zh-CN">中文: 珍珠 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/pearl/pearl.jpg" alt="Pearl" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/pearl/pearl.jpg" alt="Three white round pearls show a soft iridescent sheen." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="pearl" current-gem-label="Pearl" />
@@ -75,8 +75,8 @@ gem: pearl
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/pearl/pearl-gallery-1.jpg" alt="Pearl" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/pearl/pearl-gallery-2.jpg" alt="Pearl" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/pearl/pearl-gallery-1.jpg" alt="A slender metal pin is topped with pale pearl-like ornaments." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/pearl/pearl-gallery-2.jpg" alt="A black-and-white portrait shows a woman wearing a strand necklace." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

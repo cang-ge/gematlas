@@ -21,7 +21,7 @@ gem: garnet-demantoid
     </dl>
     <a class="gem-detail__language" href="../zh/gems/garnet-demantoid.html" hreflang="zh-CN">中文: 翠榴石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-demantoid/garnet-demantoid.png" alt="Demantoid (Garnet)" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/garnet-demantoid/garnet-demantoid.png" alt="An oval orange-gold faceted gemstone catches warm light." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="garnet-demantoid" current-gem-label="Demantoid (Garnet)" />
@@ -75,9 +75,9 @@ gem: garnet-demantoid
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-1.png" alt="Demantoid (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-2.png" alt="Demantoid (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-3.png" alt="Demantoid (Garnet)" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-1.png" alt="A deep-green oval faceted gem rests on a dark background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-2.png" alt="A vivid green round faceted gem is held in tweezers." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/garnet-demantoid/garnet-demantoid-gallery-3.png" alt="A pale-green round faceted gem is shown against black." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

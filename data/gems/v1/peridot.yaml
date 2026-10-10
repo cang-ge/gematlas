@@ -34,5 +34,9 @@ history_zh: |
 history_en: |
   Among the oldest gemstones, peridot was Egypt's 'gem of the sun'. China and Pakistan now lead supply.
 images:
-  main: peridot.png
+  main:
+    src: "peridot.png"
+    alt:
+      zh: "一枚鲜绿色柱状晶体嵌在深色母岩上。"
+      en: "A vivid green prismatic crystal is embedded in dark host rock."
   gallery: []

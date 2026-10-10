@@ -21,7 +21,7 @@ gem: ruby
     </dl>
     <a class="gem-detail__language" href="../zh/gems/ruby.html" hreflang="zh-CN">中文: 红宝石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/ruby/ruby.png" alt="Ruby" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/ruby/ruby.png" alt="A deep-red oval faceted gem is set in a ring bordered with clear stones." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="ruby" current-gem-label="Ruby" />
@@ -61,7 +61,7 @@ gem: ruby
 <div class="gem-detail__treatment">
   <div class="gem-detail__treatment-row"><span>Common methods</span><strong>Heat treatment</strong></div>
   <div class="gem-detail__treatment-row"><span>Disclosure required</span><strong class="is-required">Yes</strong></div>
-  <p class="gem-detail__treatment-note"><span>Note</span>GIA notes that rubies with an independent lab report confirming no evidence of heat treatment command a premium due to rarity; an individual stone's value also depends on color, clarity, size, origin, and other treatments.</p>
+  <p class="gem-detail__treatment-note"><span>Note</span>GIA notes that rubies with an independent lab report confirming no evidence of heat treatment command a premium due to rarity; an individual stone&#39;s value also depends on color, clarity, size, origin, and other treatments.</p>
 </div>
 
 ## Origin Records
@@ -75,8 +75,8 @@ gem: ruby
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/ruby/ruby-gallery-1.png" alt="Ruby" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/ruby/ruby-gallery-2.png" alt="Ruby" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/ruby/ruby-gallery-1.png" alt="A ring with a red oval center stone is shown against a dark background." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/ruby/ruby-gallery-2.png" alt="A pinkish-red rectangular center stone is set in a gold-colored ring." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: iolite
     </dl>
     <a class="gem-detail__language" href="../../gems/iolite.html" hreflang="en">English: Iolite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/iolite/iolite.jpg" alt="堇青石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/iolite/iolite.jpg" alt="两颗椭圆形刻面宝石并列，呈深蓝紫与灰紫色。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="iolite" current-gem-label="堇青石" />
@@ -75,9 +75,9 @@ gem: iolite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/iolite/iolite-gallery-1.jpg" alt="堇青石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/iolite/iolite-gallery-2.jpg" alt="堇青石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/iolite/iolite-gallery-3.jpg" alt="堇青石" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/iolite/iolite-gallery-1.jpg" alt="一块深蓝灰色不规则粗晶体置于浅色背景上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/iolite/iolite-gallery-2.jpg" alt="多颗蓝紫色椭圆形与水滴形刻面宝石散放。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/iolite/iolite-gallery-3.jpg" alt="一块浅蓝色半透明粗晶体立于绿色背景前。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

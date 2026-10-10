@@ -21,7 +21,7 @@ gem: pearl
     </dl>
     <a class="gem-detail__language" href="../../gems/pearl.html" hreflang="en">English: Pearl <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/pearl/pearl.jpg" alt="珍珠" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/pearl/pearl.jpg" alt="三颗白色圆珠并列，表面呈现柔和的彩色光泽。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="pearl" current-gem-label="珍珠" />
@@ -75,8 +75,8 @@ gem: pearl
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/pearl/pearl-gallery-1.jpg" alt="珍珠" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/pearl/pearl-gallery-2.jpg" alt="珍珠" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/pearl/pearl-gallery-1.jpg" alt="一枚细长金属别针顶端装饰着浅色珠石。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/pearl/pearl-gallery-2.jpg" alt="一幅黑白女性肖像中，人物佩戴珠串项链。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

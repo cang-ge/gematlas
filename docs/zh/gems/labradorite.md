@@ -21,7 +21,7 @@ gem: labradorite
     </dl>
     <a class="gem-detail__language" href="../../gems/labradorite.html" hreflang="en">English: Labradorite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/labradorite/labradorite.png" alt="拉长石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/labradorite/labradorite.png" alt="一块抛光椭圆石在深色底座上显出蓝色光带。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="labradorite" current-gem-label="拉长石" />
@@ -75,8 +75,8 @@ gem: labradorite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/labradorite/labradorite-gallery-1.png" alt="拉长石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/labradorite/labradorite-gallery-2.png" alt="拉长石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/labradorite/labradorite-gallery-1.png" alt="一串圆珠手链在手掌上呈现蓝绿色反光。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/labradorite/labradorite-gallery-2.png" alt="手持椭圆形抛光石，表面呈现明显蓝色光带。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

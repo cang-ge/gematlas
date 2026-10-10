@@ -21,7 +21,7 @@ gem: garnet-pyrope
     </dl>
     <a class="gem-detail__language" href="../../gems/garnet-pyrope.html" hreflang="en">English: Pyrope (Garnet) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/garnet-pyrope/garnet-pyrope.png" alt="镁铝榴石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/garnet-pyrope/garnet-pyrope.png" alt="两排粉红至紫红色圆形刻面宝石并列摆放。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="garnet-pyrope" current-gem-label="镁铝榴石" />

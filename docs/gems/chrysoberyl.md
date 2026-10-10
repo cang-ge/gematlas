@@ -21,7 +21,7 @@ gem: chrysoberyl
     </dl>
     <a class="gem-detail__language" href="../zh/gems/chrysoberyl.html" hreflang="zh-CN">中文: 金绿宝石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/chrysoberyl/chrysoberyl.jpg" alt="Chrysoberyl" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/chrysoberyl/chrysoberyl.jpg" alt="A pale yellow-green translucent rough stone with irregular faces." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="chrysoberyl" current-gem-label="Chrysoberyl" />
@@ -75,9 +75,9 @@ gem: chrysoberyl
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-1.jpg" alt="Chrysoberyl" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-2.jpg" alt="Chrysoberyl" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-3.jpg" alt="Chrysoberyl" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-1.jpg" alt="Close view of an irregular pale yellow-green crystal." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-2.jpg" alt="A gold floral brooch is set with small green and red stones." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/chrysoberyl/chrysoberyl-gallery-3.jpg" alt="A dark gray rough crystal is shown beside a length scale." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: malachite
     </dl>
     <a class="gem-detail__language" href="../../gems/malachite.html" hreflang="en">English: Malachite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/malachite/malachite.jpg" alt="孔雀石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/malachite/malachite.jpg" alt="一串深浅绿色圆珠首饰悬挂摆放。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="malachite" current-gem-label="孔雀石" />
@@ -75,8 +75,8 @@ gem: malachite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/malachite/malachite-gallery-1.jpg" alt="孔雀石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/malachite/malachite-gallery-2.jpg" alt="孔雀石" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/malachite/malachite-gallery-1.jpg" alt="一块深绿色粗糙矿石表面带有亮绿色区域。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/malachite/malachite-gallery-2.jpg" alt="两块抛光截面呈现鲜明的绿色同心带纹。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

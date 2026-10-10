@@ -21,7 +21,7 @@ gem: heliodor
     </dl>
     <a class="gem-detail__language" href="../../gems/heliodor.html" hreflang="en">English: Heliodor (golden beryl) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/heliodor/heliodor.jpg" alt="金绿柱石（金绿玉）" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/heliodor/heliodor.jpg" alt="两件黄色宝石标本置于带有标签的展示盒中。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="heliodor" current-gem-label="金绿柱石（金绿玉）" />
@@ -75,9 +75,9 @@ gem: heliodor
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/heliodor/heliodor-gallery-1.png" alt="金绿柱石（金绿玉）" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/heliodor/heliodor-gallery-2.png" alt="金绿柱石（金绿玉）" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
-<figure><img src="../../images/gems/heliodor/heliodor-gallery-3.png" alt="金绿柱石（金绿玉）" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
+<figure><img src="../../images/gems/heliodor/heliodor-gallery-1.png" alt="一枚方形黄色主石镶于复古风格金色手镯。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/heliodor/heliodor-gallery-2.png" alt="一颗长方形明亮黄色刻面宝石置于浅灰背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/heliodor/heliodor-gallery-3.png" alt="一颗方形黄色刻面宝石呈现密集的几何切面。" loading="lazy" decoding="async"><figcaption>证据 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

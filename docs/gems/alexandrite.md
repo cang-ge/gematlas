@@ -21,7 +21,7 @@ gem: alexandrite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/alexandrite.html" hreflang="zh-CN">中文: 亚历山大石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/alexandrite/alexandrite.jpg" alt="Alexandrite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/alexandrite/alexandrite.jpg" alt="Purple crystals fluoresce brightly under ultraviolet light." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="alexandrite" current-gem-label="Alexandrite" />
@@ -75,9 +75,9 @@ gem: alexandrite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/alexandrite/alexandrite-gallery-1.jpg" alt="Alexandrite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/alexandrite/alexandrite-gallery-2.jpg" alt="Alexandrite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
-<figure><img src="../images/gems/alexandrite/alexandrite-gallery-3.jpg" alt="Alexandrite" loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
+<figure><img src="../images/gems/alexandrite/alexandrite-gallery-1.jpg" alt="Two cushion-cut gems sit side by side, one green and one purplish red." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/alexandrite/alexandrite-gallery-2.jpg" alt="Two rough crystals of different tones rest on a light gray background." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/alexandrite/alexandrite-gallery-3.jpg" alt="Close view of a translucent brownish-yellow rough crystal." loading="lazy" decoding="async"><figcaption>Evidence 03</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

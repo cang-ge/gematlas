@@ -21,7 +21,7 @@ gem: quartz-catseye
     </dl>
     <a class="gem-detail__language" href="../zh/gems/quartz-catseye.html" hreflang="zh-CN">中文: 石英猫眼 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/quartz-catseye/quartz-catseye.jpg" alt="Quartz Cat&#39;s-eye" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/quartz-catseye/quartz-catseye.jpg" alt="A golden-yellow oval polished cabochon shows a bright band of light." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="quartz-catseye" current-gem-label="Quartz Cat&#39;s-eye" />
@@ -75,7 +75,7 @@ gem: quartz-catseye
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/quartz-catseye/quartz-catseye-gallery-1.png" alt="Quartz Cat&#39;s-eye" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/quartz-catseye/quartz-catseye-gallery-1.png" alt="A golden oval center stone is surrounded by clear accent stones in a ring." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

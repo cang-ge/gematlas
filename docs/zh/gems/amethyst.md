@@ -21,7 +21,7 @@ gem: amethyst
     </dl>
     <a class="gem-detail__language" href="../../gems/amethyst.html" hreflang="en">English: Amethyst <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/amethyst/amethyst.png" alt="紫晶" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/amethyst/amethyst.png" alt="多颗半透明紫色圆珠串在一起，近距离呈现其色泽。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="amethyst" current-gem-label="紫晶" />

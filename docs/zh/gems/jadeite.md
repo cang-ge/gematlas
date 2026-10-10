@@ -21,7 +21,7 @@ gem: jadeite
     </dl>
     <a class="gem-detail__language" href="../../gems/jadeite.html" hreflang="en">English: Jadeite (Burmese Jade) <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/jadeite/jadeite.png" alt="翡翠" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/jadeite/jadeite.png" alt="一枚绿色圆形浮雕饰件呈现立体人物图案。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="jadeite" current-gem-label="翡翠" />
@@ -75,8 +75,8 @@ gem: jadeite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/jadeite/jadeite-gallery-1.png" alt="翡翠" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
-<figure><img src="../../images/gems/jadeite/jadeite-gallery-2.png" alt="翡翠" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
+<figure><img src="../../images/gems/jadeite/jadeite-gallery-1.png" alt="数件绿色椭圆形首饰与配套耳饰摆在木质表面上。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/jadeite/jadeite-gallery-2.png" alt="一只半透明绿色圆环手镯置于黑色背景上。" loading="lazy" decoding="async"><figcaption>证据 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

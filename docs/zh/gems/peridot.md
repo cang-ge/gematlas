@@ -21,7 +21,7 @@ gem: peridot
     </dl>
     <a class="gem-detail__language" href="../../gems/peridot.html" hreflang="en">English: Peridot <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/peridot/peridot.png" alt="橄榄石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/peridot/peridot.png" alt="一枚鲜绿色柱状晶体嵌在深色母岩上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="peridot" current-gem-label="橄榄石" />

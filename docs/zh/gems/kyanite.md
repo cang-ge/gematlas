@@ -21,7 +21,7 @@ gem: kyanite
     </dl>
     <a class="gem-detail__language" href="../../gems/kyanite.html" hreflang="en">English: Kyanite <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/kyanite/kyanite.jpg" alt="蓝晶石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/kyanite/kyanite.jpg" alt="多颗蓝绿色长方形小宝石散放在浅色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="kyanite" current-gem-label="蓝晶石" />
@@ -75,7 +75,7 @@ gem: kyanite
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/kyanite/kyanite-gallery-1.jpg" alt="蓝晶石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/kyanite/kyanite-gallery-1.jpg" alt="一枚细长的亮蓝色晶体横置于棕色木质表面。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: aventurine-quartz
     </dl>
     <a class="gem-detail__language" href="../../gems/aventurine-quartz.html" hreflang="en">English: Aventurine Quartz <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../../images/gems/aventurine-quartz/aventurine-quartz.png" alt="东陵石 / 砂金石" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../../images/gems/aventurine-quartz/aventurine-quartz.png" alt="一只浅绿色抛光宽手镯置于黑色背景上。" loading="eager" decoding="async"><figcaption><span>主视图</span><span>视觉参考 · 不等同于鉴定证据</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="zh" current-gem="aventurine-quartz" current-gem-label="东陵石 / 砂金石" />
@@ -75,7 +75,7 @@ gem: aventurine-quartz
 ## 图像证据
 
 <div class="gem-detail__gallery" aria-label="图像证据画廊">
-<figure><img src="../../images/gems/aventurine-quartz/aventurine-quartz-gallery-1.png" alt="东陵石 / 砂金石" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
+<figure><img src="../../images/gems/aventurine-quartz/aventurine-quartz-gallery-1.png" alt="一串绿色圆珠围绕着一块棕灰色石头摆放。" loading="lazy" decoding="async"><figcaption>证据 01</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

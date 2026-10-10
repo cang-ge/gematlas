@@ -21,7 +21,7 @@ gem: sapphire
     </dl>
     <a class="gem-detail__language" href="../zh/gems/sapphire.html" hreflang="zh-CN">中文: 蓝宝石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/sapphire/sapphire.png" alt="Sapphire" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/sapphire/sapphire.png" alt="A deep-blue round faceted gemstone is held in tweezers." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="sapphire" current-gem-label="Sapphire" />
@@ -75,8 +75,8 @@ gem: sapphire
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/sapphire/sapphire-gallery-1.png" alt="Sapphire" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/sapphire/sapphire-gallery-2.png" alt="Sapphire" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/sapphire/sapphire-gallery-1.png" alt="A blue oval center stone is surrounded by clear accents in a ring." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/sapphire/sapphire-gallery-2.png" alt="A square blue center stone is set in a ring with yellow and clear accents." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">

@@ -21,7 +21,7 @@ gem: malachite
     </dl>
     <a class="gem-detail__language" href="../zh/gems/malachite.html" hreflang="zh-CN">中文: 孔雀石 <span aria-hidden="true">↗</span></a>
   </div>
-  <figure class="gem-detail__hero-media"><img src="../images/gems/malachite/malachite.jpg" alt="Malachite" loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
+  <figure class="gem-detail__hero-media"><img src="../images/gems/malachite/malachite.jpg" alt="A strand of dark- and light-green beads is displayed." loading="eager" decoding="async"><figcaption><span>Primary view</span><span>Visual reference · not identification evidence</span></figcaption></figure>
 </div>
 
 <GemAssistPanel locale="en" current-gem="malachite" current-gem-label="Malachite" />
@@ -75,8 +75,8 @@ gem: malachite
 ## Image Evidence
 
 <div class="gem-detail__gallery" aria-label="Image evidence gallery">
-<figure><img src="../images/gems/malachite/malachite-gallery-1.jpg" alt="Malachite" loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
-<figure><img src="../images/gems/malachite/malachite-gallery-2.jpg" alt="Malachite" loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
+<figure><img src="../images/gems/malachite/malachite-gallery-1.jpg" alt="A rough dark-green mineral specimen has bright-green areas." loading="lazy" decoding="async"><figcaption>Evidence 01</figcaption></figure>
+<figure><img src="../images/gems/malachite/malachite-gallery-2.jpg" alt="Two polished cross-sections show vivid concentric green bands." loading="lazy" decoding="async"><figcaption>Evidence 02</figcaption></figure>
 </div>
 
 <div class="gem-detail__pager-shell">
