@@ -158,7 +158,7 @@ tests/                         # Vitest 数据与双语测试
 
 ### 环境要求
 
-- Node.js 20 或更高版本
+- Node.js 20.12 或更高版本（本地 `.env.local` 加载器所需）
 - pnpm 9 或更高版本
 
 项目通过 `packageManager` 和 lockfile 固定 pnpm 版本，可以使用 Corepack 启用对应的包管理器：

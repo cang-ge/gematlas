@@ -158,7 +158,7 @@ tests/                         # Vitest data and i18n checks
 
 ### Requirements
 
-- Node.js 20 or newer
+- Node.js 20.12 or newer (required by the local `.env.local` loader)
 - pnpm 9 or newer
 
 The repository pins pnpm through `packageManager` and the lockfile. Corepack can activate the expected package-manager version:
