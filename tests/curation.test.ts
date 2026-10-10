@@ -17,6 +17,10 @@ const baseRequest: DraftRequest = {
 describe('P1-A curation contracts', () => {
   it('accepts only HTTPS metadata and allowlisted paths', () => {
     expect(DraftRequestSchema.safeParse(baseRequest).success).toBe(true)
+    const { fieldPaths: _paths, ...autoRequest } = baseRequest
+    expect(DraftRequestSchema.safeParse(autoRequest).success).toBe(true)
+    expect(DraftRequestSchema.safeParse({ ...baseRequest, fieldPaths: [] }).success).toBe(false)
+    expect(DraftRequestSchema.safeParse({ ...baseRequest, fieldPaths: ['category.mineral_en', 'category.mineral_en'] }).success).toBe(false)
     expect(DraftRequestSchema.safeParse({ ...baseRequest, fieldPaths: ['images.main'] }).success).toBe(false)
     expect(DraftRequestSchema.safeParse({ ...baseRequest, source: { ...baseRequest.source, url: 'http://example.org' } }).success).toBe(false)
     expect(validateFieldValue('physical.specific_gravity', 3.52)).toBe(3.52)
@@ -26,8 +30,83 @@ describe('P1-A curation contracts', () => {
   it('returns visibly demo-only deterministic proposals', async () => {
     const result = await buildDraft(baseRequest, new MockDraftProvider(), await gemsPromise)
     expect(result.demoOnly).toBe(true)
+    expect(result.selectionMode).toBe('manual')
     expect(result.proposals).toHaveLength(2)
     expect(result.proposals[0]?.rationale).toContain('不构成事实依据')
+  })
+
+  it('automatically selects only evidenced fields and attaches current values locally', async () => {
+    const { fieldPaths: _manualPaths, ...autoRequest } = baseRequest
+    let providerInput: Parameters<import('../scripts/curation/draft').DraftProvider['draft']>[0] | undefined
+    const provider = {
+      mode: 'real' as const, model: 'fake-auto', endpointHost: 'test.invalid',
+      async draft(input: Parameters<import('../scripts/curation/draft').DraftProvider['draft']>[0]) {
+        providerInput = input
+        return [{ fieldPath: 'physical.hardness_note_en' as const, proposedValue: 'Mohs hardness 9', sourceQuote: 'hardness of 9 on the Mohs scale', rationale: 'Directly stated in the excerpt.' }]
+      },
+    }
+    const result = await buildDraft(autoRequest, provider, await gemsPromise)
+    expect(result.selectionMode).toBe('auto')
+    expect(result.proposals).toHaveLength(1)
+    expect(result.proposals[0]?.currentValue).toEqual((await gemsPromise).find(gem => gem.id === 'ruby')?.physical.hardness_note_en)
+    expect(providerInput?.selectionMode).toBe('auto')
+    expect(JSON.stringify(providerInput)).not.toContain('GIA Ruby Guide')
+    expect(JSON.stringify(providerInput)).not.toContain('https://example.org')
+    expect(JSON.stringify(providerInput)).not.toContain('currentValue')
+  })
+
+  it('sends only the excerpt and field catalog to the real provider in auto mode', async () => {
+    const { fieldPaths: _manualPaths, ...autoRequest } = baseRequest
+    let sentBody = ''
+    const provider = new OpenAICompatibleDraftProvider({
+      endpoint: 'https://model.example/v1/chat/completions', apiKey: 'test-secret', model: 'test-model', timeoutMs: 1000,
+      fetchImpl: async (_url, init) => {
+        sentBody = String(init?.body)
+        return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ proposals: [
+          { fieldPath: 'physical.hardness_note_en', proposedValue: 'Mohs hardness 9', sourceQuote: 'hardness of 9 on the Mohs scale', rationale: 'Directly stated.' },
+        ] }) } }] }), { status: 200 })
+      },
+    })
+    await buildDraft(autoRequest, provider, await gemsPromise)
+    expect(sentBody).toContain('fieldCatalog')
+    expect(sentBody).toContain('physical.hardness_note_en')
+    expect(sentBody).not.toContain('GIA Ruby Guide')
+    expect(sentBody).not.toContain('https://example.org')
+    expect(sentBody).not.toContain('currentValue')
+  })
+
+  it('accepts an empty automatic result and rejects unsafe automatic proposals', async () => {
+    const { fieldPaths: _manualPaths, ...autoRequest } = baseRequest
+    const emptyProvider = { mode: 'real' as const, model: 'fake-auto', endpointHost: 'test.invalid', async draft() { return [] } }
+    const empty = await buildDraft(autoRequest, emptyProvider, await gemsPromise)
+    expect(empty.proposals).toEqual([])
+    const duplicateProvider = {
+      mode: 'real' as const, model: 'fake-auto', endpointHost: 'test.invalid',
+      async draft() {
+        return [
+          { fieldPath: 'physical.hardness_note_en' as const, proposedValue: 'Mohs hardness 9', sourceQuote: 'hardness of 9 on the Mohs scale', rationale: 'Directly stated.' },
+          { fieldPath: 'physical.hardness_note_en' as const, proposedValue: 'Mohs hardness 9', sourceQuote: 'hardness of 9 on the Mohs scale', rationale: 'Duplicate.' },
+        ]
+      },
+    }
+    await expect(buildDraft(autoRequest, duplicateProvider, await gemsPromise)).rejects.toMatchObject({ code: 'OUTPUT_SCHEMA_MISMATCH' })
+    const tooManyProvider = {
+      mode: 'real' as const, model: 'fake-auto', endpointHost: 'test.invalid',
+      async draft() {
+        return ['names.zh', 'names.en', 'category.mineral_zh', 'category.mineral_en', 'category.chemical_formula', 'category.crystal_system', 'physical.hardness_note_zh', 'physical.hardness_note_en', 'physical.specific_gravity'].map(fieldPath => ({
+          fieldPath, proposedValue: 'x', sourceQuote: 'Ruby', rationale: 'too many',
+        })) as unknown as Awaited<ReturnType<import('../scripts/curation/draft').DraftProvider['draft']>>
+      },
+    }
+    await expect(buildDraft(autoRequest, tooManyProvider, await gemsPromise)).rejects.toMatchObject({ code: 'OUTPUT_SCHEMA_MISMATCH' })
+    const unsupportedProvider = {
+      mode: 'real' as const, model: 'fake-auto', endpointHost: 'test.invalid',
+      async draft() {
+        return [{ fieldPath: 'images.main', proposedValue: 'x', sourceQuote: 'Ruby', rationale: 'unsupported path' }] as unknown as Awaited<ReturnType<import('../scripts/curation/draft').DraftProvider['draft']>>
+      },
+    }
+    await expect(buildDraft(autoRequest, unsupportedProvider, await gemsPromise)).rejects.toMatchObject({ code: 'OUTPUT_SCHEMA_MISMATCH' })
+    await expect(buildDraft(autoRequest, new MockDraftProvider(), await gemsPromise)).rejects.toMatchObject({ code: 'AUTO_SELECTION_UNAVAILABLE' })
   })
 
   it('rejects unknown gems and provider-invented quotations', async () => {
@@ -92,6 +171,17 @@ describe('P1-A curation contracts', () => {
     expect(gems.find(gem => gem.id === 'ruby')).toEqual(rubyBefore)
   })
 
+  it('requires automatic candidate paths to be carried into the controlled export request', async () => {
+    const gems = await gemsPromise
+    const { fieldPaths: _manualPaths, ...autoRequest } = baseRequest
+    const change = { fieldPath: 'category.mineral_en' as const, value: 'Corundum', sourceQuote: 'Ruby is a variety of corundum', accepted: true }
+    expect(() => createExport({ request: autoRequest, changes: [change], providerMode: 'real', model: 'test-model' }, gems)).toThrowError(CurationError)
+    const output = createExport({
+      request: { ...autoRequest, fieldPaths: [change.fieldPath] }, changes: [change], providerMode: 'real', model: 'test-model',
+    }, gems)
+    expect(yaml.load(output.yaml)).toMatchObject({ proposal: { yaml_patch: { category: { mineral_en: 'Corundum' } } } })
+  })
+
   it('rejects exports with fabricated evidence or zero accepted fields', async () => {
     const base = { request: baseRequest, providerMode: 'real' as const, model: 'm' }
     const gems = await gemsPromise
@@ -104,8 +194,9 @@ describe('P1-A curation contracts', () => {
     const port = 4319
     const provider = {
       mode: 'real' as const, model: 'fake-real', endpointHost: 'mock.invalid',
-      async draft({ fields }: Parameters<import('../scripts/curation/draft').DraftProvider['draft']>[0]) {
-        return fields.map(field => ({ fieldPath: field.fieldPath, proposedValue: field.currentValue, sourceQuote: '', rationale: 'fake provider' }))
+      async draft(input: Parameters<import('../scripts/curation/draft').DraftProvider['draft']>[0]) {
+        if (input.selectionMode === 'auto') return [{ fieldPath: 'category.mineral_en' as const, proposedValue: 'Corundum', sourceQuote: 'Ruby is a variety of corundum', rationale: 'fake provider' }]
+        return input.fields.map(field => ({ fieldPath: field.fieldPath, proposedValue: field.currentValue, sourceQuote: '', rationale: 'fake provider' }))
       },
     }
     const server = createCurationServer({ root: process.cwd(), provider, mode: 'real', port })
@@ -128,6 +219,18 @@ describe('P1-A curation contracts', () => {
       })
       expect(consented.status).toBe(200)
       expect((await consented.json()).providerMode).toBe('real')
+      const { fieldPaths: _paths, ...autoRequest } = baseRequest
+      const autoWithoutConsent = await fetch(`${base}/api/draft`, {
+        method: 'POST', headers: { 'content-type': 'application/json', origin: base }, body: JSON.stringify(autoRequest),
+      })
+      expect(autoWithoutConsent.status).toBe(403)
+      const autoConsented = await fetch(`${base}/api/draft`, {
+        method: 'POST', headers: { 'content-type': 'application/json', origin: base }, body: JSON.stringify({ ...autoRequest, confirmExternalSend: true }),
+      })
+      expect(autoConsented.status).toBe(200)
+      const autoPayload = await autoConsented.json()
+      expect(autoPayload.selectionMode).toBe('auto')
+      expect(autoPayload.proposals).toHaveLength(1)
     } finally {
       await new Promise<void>((resolve, reject) => server.close(error => error ? reject(error) : resolve()))
     }

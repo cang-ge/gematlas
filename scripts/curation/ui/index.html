@@ -17,7 +17,7 @@
     <section class="intro">
       <p class="eyebrow">LOCAL · HUMAN REVIEW · NO AUTO-PUBLISH</p>
       <h1>把来源整理成<span>可审核的资料建议</span></h1>
-      <p>选择宝石与字段，粘贴来源摘录。AI 输出只是一份待审核草稿；通过后下载建议 YAML，不会改写知识库。</p>
+      <p>选择宝石与来源、粘贴原文后，真实模型模式可协助定位候选字段并生成待审核草稿；所有结果都需人工核验，不会改写知识库。</p>
     </section>
     <div id="error-summary" class="notice error" role="alert" tabindex="-1" hidden></div>
     <div id="demo-banner" class="notice demo" role="status" hidden><strong>演示模式</strong><span>Mock 回包仅用于验证操作流程，不构成事实依据。请勿把演示包作为真实资料提交。</span></div>
@@ -37,18 +37,24 @@
         <label class="field"><span class="sr-only">原文摘录</span><textarea id="excerpt" rows="7" maxlength="12000" required placeholder="粘贴与目标字段相关的原文，并保留上下文…" aria-describedby="excerpt-help excerpt-error"></textarea><div class="field-foot"><small id="excerpt-help">建议只粘贴支持本次字段的最小必要片段。</small><small id="excerpt-count">0 / 6,000</small></div><small id="excerpt-error" class="field-error"></small></label>
       </section>
       <section class="panel" aria-labelledby="fields-heading">
-        <div class="panel-heading"><span class="step">03</span><div><h2 id="fields-heading">选择要整理的字段</h2><p>每次 1–8 个字段。字段白名单不包含 ID、图片或任意 YAML 路径。</p></div></div>
-        <fieldset id="field-picker" class="field-picker" tabindex="-1" aria-describedby="field-error"><legend class="sr-only">可整理字段</legend><div id="field-options" class="field-options"></div><small id="field-error" class="field-error"></small></fieldset>
+        <div class="panel-heading"><span class="step">03</span><div><h2 id="fields-heading">确定字段范围</h2><p>自动识别仅从白名单选择最多 8 个字段；也可手动指定。</p></div></div>
+        <fieldset class="selection-modes" aria-describedby="selection-help">
+          <legend class="sr-only">字段选择方式</legend>
+          <label class="selection-choice" for="selection-auto"><input id="selection-auto" type="radio" name="selection-mode" value="auto" checked><span><strong>AI 识别字段并生成草稿</strong><small id="auto-mode-help">根据原文选取有直接依据的字段；无法确认的内容会跳过。</small></span></label>
+          <label class="selection-choice" for="selection-manual"><input id="selection-manual" type="radio" name="selection-mode" value="manual"><span><strong>手动选择字段</strong><small>自行勾选 1–8 项，再生成对应草稿。</small></span></label>
+        </fieldset>
+        <small id="selection-help" class="field-error"></small>
+        <fieldset id="field-picker" class="field-picker" tabindex="-1" aria-describedby="field-error" hidden><legend class="sr-only">可整理字段</legend><div id="field-options" class="field-options"></div><small id="field-error" class="field-error"></small></fieldset>
       </section>
       <section id="real-confirm-panel" class="notice transmission" hidden>
-        <label class="checkline"><input id="real-confirm" type="checkbox" aria-describedby="real-confirm-error"><span><strong>确认发送本次资料给外部模型</strong><br>将发送：原文摘录、所选字段路径及当前字段值。不会发送来源标题、URL 或页码。请确认摘录不含个人信息、凭据或保密内容。</span></label><small id="real-confirm-error" class="field-error"></small>
+        <label class="checkline"><input id="real-confirm" type="checkbox" aria-describedby="real-confirm-error"><span><strong>确认发送本次资料给外部模型</strong><br><span id="external-send-copy">请先选择字段模式。</span>请确认摘录不含个人信息、凭据或保密内容。</span></label><small id="real-confirm-error" class="field-error"></small>
       </section>
-      <div class="actions"><button id="generate-button" class="button primary" type="submit">生成待审核草稿 <span aria-hidden="true">→</span></button><span id="form-status" role="status" aria-live="polite"></span></div>
+      <div class="actions"><button id="generate-button" class="button primary" type="submit"><span id="generate-label">识别字段并生成待审核草稿</span> <span aria-hidden="true">→</span></button><span id="form-status" role="status" aria-live="polite"></span></div>
     </form>
     <section id="review-panel" class="panel review-panel" aria-labelledby="review-heading" hidden>
       <div class="panel-heading"><span class="step">04</span><div><h2 id="review-heading">逐项审核草稿</h2><p>核对当前值、建议值与原文引句。即使引句存在，也不代表语义已被证明。</p></div></div>
       <div id="proposal-list" class="proposal-list"></div>
-      <div class="actions export-actions"><button id="export-button" class="button primary" type="button">下载已接受字段的 YAML 建议包</button><span id="export-status" role="status" aria-live="polite"></span></div>
+      <div id="export-actions" class="actions export-actions"><button id="export-button" class="button primary" type="button">下载已接受字段的 YAML 建议包</button><span id="export-status" role="status" aria-live="polite"></span></div>
     </section>
     <footer><span>仅绑定本机 127.0.0.1</span><span>建议包状态：pending-review</span><span>不自动写入 / 发布正式 YAML</span></footer>
   </main>
